@@ -3283,13 +3283,13 @@
   "away": "Göçmenköy İYSK",
   "date": "2026-11-29",
   "time": null,
-  "home_score": 0,
+  "home_score": 2,
   "away_score": 0,
   "status": null,
   "venue": "Mormenekşe Cemal Balses Stadı",
-  "rev": 3,
+  "rev": 4,
   "extra": {
-   "stamp": "20261129T120108Z",
+   "stamp": "20261129T121557Z",
    "venue_tries": 1
   }
  },
@@ -3337,13 +3337,13 @@
   "away": "Akdoğan SK",
   "date": "2026-11-29",
   "time": null,
-  "home_score": 0,
+  "home_score": 1,
   "away_score": 0,
   "status": null,
   "venue": "Dikmen Dr. Fazıl Küçük Stadı",
-  "rev": 3,
+  "rev": 4,
   "extra": {
-   "stamp": "20261129T120108Z",
+   "stamp": "20261129T121557Z",
    "venue_tries": 1
   }
  },
@@ -3351,17 +3351,17 @@
   "match_no": 25525,
   "league": "1-lig",
   "week": 12,
-  "home": "Lapta Türk Birliği SK",
+  "home": "Lapta Türk Birliği SK İlk Yarı",
   "away": "Düzkaya KOSK",
   "date": "2026-11-29",
-  "time": "14:00",
-  "home_score": null,
-  "away_score": null,
+  "time": null,
+  "home_score": 1,
+  "away_score": 0,
   "status": null,
   "venue": "Lapta Şht. Şevket Kadir Stadı",
-  "rev": 2,
+  "rev": 3,
   "extra": {
-   "stamp": "20261120T110107Z",
+   "stamp": "20261129T121557Z",
    "venue_tries": 1
   }
  },
@@ -3391,13 +3391,13 @@
   "away": "Yeniboğaziçi DSK",
   "date": "2026-11-29",
   "time": null,
-  "home_score": 0,
-  "away_score": 0,
+  "home_score": 1,
+  "away_score": 1,
   "status": null,
   "venue": "Karaoğlanoğlu Orhan Dural Stadı",
-  "rev": 3,
+  "rev": 4,
   "extra": {
-   "stamp": "20261129T120108Z",
+   "stamp": "20261129T121557Z",
    "venue_tries": 1
   }
  },

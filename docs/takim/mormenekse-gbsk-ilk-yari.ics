@@ -10,11 +10,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:ktff-25521@ktff-takvim
-DTSTAMP:20261129T120108Z
-SEQUENCE:3
+DTSTAMP:20261129T121557Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:⚽ Mormenekşe GBSK İlk Yarı 0–0 Göçmenköy İYSK
+SUMMARY:⚽ Mormenekşe GBSK İlk Yarı 2–0 Göçmenköy İYSK
 DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25521\n📍 Mormen
  ekşe Cemal Balses Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://k
  tff.org/maclar/25521
@@ -24,14 +24,14 @@ STATUS:CONFIRMED
 LOCATION:Mormenekşe Cemal Balses Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mormenekşe GBSK İlk Yarı 0–0 
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mormenekşe GBSK İlk Yarı 2–0 
  Göçmenköy İYSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mormenekşe GBSK İlk Y
- arı 0–0 Göçmenköy İYSK
+ arı 2–0 Göçmenköy İYSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
