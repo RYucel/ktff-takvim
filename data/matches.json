@@ -3279,7 +3279,7 @@
   "match_no": 25521,
   "league": "1-lig",
   "week": 12,
-  "home": "Mormenekşe GBSK Devre Arası",
+  "home": "Mormenekşe GBSK İkinci Yarı",
   "away": "Göçmenköy İYSK",
   "date": "2026-11-29",
   "time": null,
@@ -3287,9 +3287,9 @@
   "away_score": 1,
   "status": null,
   "venue": "Mormenekşe Cemal Balses Stadı",
-  "rev": 6,
+  "rev": 7,
   "extra": {
-   "stamp": "20261129T130105Z",
+   "stamp": "20261129T131544Z",
    "venue_tries": 1
   }
  },
@@ -3320,12 +3320,12 @@
   "date": "2026-11-29",
   "time": null,
   "home_score": 2,
-  "away_score": 0,
+  "away_score": 1,
   "status": null,
   "venue": "Gönyeli Stadı",
-  "rev": 5,
+  "rev": 6,
   "extra": {
-   "stamp": "20261129T130105Z",
+   "stamp": "20261129T131544Z",
    "venue_tries": 1
   }
  },
@@ -3333,7 +3333,7 @@
   "match_no": 25524,
   "league": "1-lig",
   "week": 12,
-  "home": "Çello Dikmen Gücü SK Devre Arası",
+  "home": "Çello Dikmen Gücü SK İkinci Yarı",
   "away": "Akdoğan SK",
   "date": "2026-11-29",
   "time": null,
@@ -3341,9 +3341,9 @@
   "away_score": 0,
   "status": null,
   "venue": "Dikmen Dr. Fazıl Küçük Stadı",
-  "rev": 5,
+  "rev": 6,
   "extra": {
-   "stamp": "20261129T130105Z",
+   "stamp": "20261129T131544Z",
    "venue_tries": 1
   }
  },
@@ -3351,7 +3351,7 @@
   "match_no": 25525,
   "league": "1-lig",
   "week": 12,
-  "home": "Lapta Türk Birliği SK Devre Arası",
+  "home": "Lapta Türk Birliği SK İkinci Yarı",
   "away": "Düzkaya KOSK",
   "date": "2026-11-29",
   "time": null,
@@ -3359,9 +3359,9 @@
   "away_score": 0,
   "status": null,
   "venue": "Lapta Şht. Şevket Kadir Stadı",
-  "rev": 5,
+  "rev": 6,
   "extra": {
-   "stamp": "20261129T130105Z",
+   "stamp": "20261129T131544Z",
    "venue_tries": 1
   }
  },
@@ -3369,7 +3369,7 @@
   "match_no": 25526,
   "league": "1-lig",
   "week": 12,
-  "home": "Maraş GSK Devre Arası",
+  "home": "Maraş GSK İkinci Yarı",
   "away": "M. Hacıali Yılmazköy SK",
   "date": "2026-11-29",
   "time": null,
@@ -3377,9 +3377,9 @@
   "away_score": 0,
   "status": null,
   "venue": "Maraş Necip Halil Kartal Stadı",
-  "rev": 4,
+  "rev": 5,
   "extra": {
-   "stamp": "20261129T130105Z",
+   "stamp": "20261129T131544Z",
    "venue_tries": 1
   }
  },
@@ -3387,17 +3387,17 @@
   "match_no": 25527,
   "league": "1-lig",
   "week": 12,
-  "home": "Karaoğlanoğlu SK Devre Arası",
+  "home": "Karaoğlanoğlu SK İkinci Yarı",
   "away": "Yeniboğaziçi DSK",
   "date": "2026-11-29",
   "time": null,
-  "home_score": 2,
+  "home_score": 3,
   "away_score": 2,
   "status": null,
   "venue": "Karaoğlanoğlu Orhan Dural Stadı",
-  "rev": 7,
+  "rev": 8,
   "extra": {
-   "stamp": "20261129T130105Z",
+   "stamp": "20261129T131544Z",
    "venue_tries": 1
   }
  },
