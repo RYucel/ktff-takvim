@@ -3315,17 +3315,17 @@
   "match_no": 25523,
   "league": "1-lig",
   "week": 12,
-  "home": "Gönyeli SK İkinci Yarı",
+  "home": "Gönyeli SK",
   "away": "Geçitkale GSK",
   "date": "2026-11-29",
-  "time": null,
-  "home_score": 4,
+  "time": "14:00",
+  "home_score": 8,
   "away_score": 1,
   "status": null,
   "venue": "Gönyeli Stadı",
-  "rev": 7,
+  "rev": 8,
   "extra": {
-   "stamp": "20261129T133102Z",
+   "stamp": "20261129T134544Z",
    "venue_tries": 1
   }
  },
@@ -3391,13 +3391,13 @@
   "away": "Yeniboğaziçi DSK",
   "date": "2026-11-29",
   "time": null,
-  "home_score": 3,
+  "home_score": 4,
   "away_score": 3,
   "status": null,
   "venue": "Karaoğlanoğlu Orhan Dural Stadı",
-  "rev": 9,
+  "rev": 10,
   "extra": {
-   "stamp": "20261129T133102Z",
+   "stamp": "20261129T134544Z",
    "venue_tries": 1
   }
  },

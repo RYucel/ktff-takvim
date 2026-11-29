@@ -2048,33 +2048,6 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ktff-25523@ktff-takvim
-DTSTAMP:20261129T133102Z
-SEQUENCE:7
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:⚽ Gönyeli SK İkinci Yarı 4–1 Geçitkale GSK
-DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25523\n📍 Gönye
- li Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://ktff.org/maclar/2
- 5523
-URL:https://ktff.org/maclar/25523
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Gönyeli Stadı
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Gönyeli SK İkinci Yarı 4–1 Ge
- çitkale GSK
-TRIGGER:-PT2H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Gönyeli SK İkinci Yar
- ı 4–1 Geçitkale GSK
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ktff-25524@ktff-takvim
 DTSTAMP:20261129T133102Z
 SEQUENCE:7
@@ -2157,11 +2130,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25527@ktff-takvim
-DTSTAMP:20261129T133102Z
-SEQUENCE:9
+DTSTAMP:20261129T134544Z
+SEQUENCE:10
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:⚽ Karaoğlanoğlu SK İkinci Yarı 3–3 Yeniboğaziçi DSK
+SUMMARY:⚽ Karaoğlanoğlu SK İkinci Yarı 4–3 Yeniboğaziçi DSK
 DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25527\n📍 Karao
  ğlanoğlu Orhan Dural Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https
  ://ktff.org/maclar/25527
@@ -2171,14 +2144,39 @@ STATUS:CONFIRMED
 LOCATION:Karaoğlanoğlu Orhan Dural Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Karaoğlanoğlu SK İkinci Yarı 3
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Karaoğlanoğlu SK İkinci Yarı 4
  –3 Yeniboğaziçi DSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Karaoğlanoğlu SK İki
- nci Yarı 3–3 Yeniboğaziçi DSK
+ nci Yarı 4–3 Yeniboğaziçi DSK
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ktff-25523@ktff-takvim
+DTSTAMP:20261129T134544Z
+SEQUENCE:8
+DTSTART:20261129T120000Z
+DTEND:20261129T135000Z
+SUMMARY:⚽ Gönyeli SK 8–1 Geçitkale GSK
+DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25523\n📍 Gönye
+ li Stadı\n🔗 https://ktff.org/maclar/25523
+URL:https://ktff.org/maclar/25523
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Gönyeli Stadı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Gönyeli SK 8–1 Geçitkale GSK
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Gönyeli SK 8–1 Geçi
+ tkale GSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
