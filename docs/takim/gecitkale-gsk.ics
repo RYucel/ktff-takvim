@@ -292,11 +292,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25523@ktff-takvim
-DTSTAMP:20261129T120108Z
-SEQUENCE:3
+DTSTAMP:20261129T124557Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:⚽ Gönyeli SK İlk Yarı 0–0 Geçitkale GSK
+SUMMARY:⚽ Gönyeli SK İlk Yarı 2–0 Geçitkale GSK
 DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25523\n📍 Gönye
  li Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://ktff.org/maclar/2
  5523
@@ -306,14 +306,14 @@ STATUS:CONFIRMED
 LOCATION:Gönyeli Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Gönyeli SK İlk Yarı 0–0 Geçi
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Gönyeli SK İlk Yarı 2–0 Geçi
  tkale GSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Gönyeli SK İlk Yarı 
- 0–0 Geçitkale GSK
+ 2–0 Geçitkale GSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

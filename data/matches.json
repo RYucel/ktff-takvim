@@ -3284,12 +3284,12 @@
   "date": "2026-11-29",
   "time": null,
   "home_score": 2,
-  "away_score": 0,
+  "away_score": 1,
   "status": null,
   "venue": "Mormenekşe Cemal Balses Stadı",
-  "rev": 4,
+  "rev": 5,
   "extra": {
-   "stamp": "20261129T121557Z",
+   "stamp": "20261129T124557Z",
    "venue_tries": 1
   }
  },
@@ -3319,13 +3319,13 @@
   "away": "Geçitkale GSK",
   "date": "2026-11-29",
   "time": null,
-  "home_score": 0,
+  "home_score": 2,
   "away_score": 0,
   "status": null,
   "venue": "Gönyeli Stadı",
-  "rev": 3,
+  "rev": 4,
   "extra": {
-   "stamp": "20261129T120108Z",
+   "stamp": "20261129T124557Z",
    "venue_tries": 1
   }
  },
@@ -3392,12 +3392,12 @@
   "date": "2026-11-29",
   "time": null,
   "home_score": 2,
-  "away_score": 1,
+  "away_score": 2,
   "status": null,
   "venue": "Karaoğlanoğlu Orhan Dural Stadı",
-  "rev": 5,
+  "rev": 6,
   "extra": {
-   "stamp": "20261129T123058Z",
+   "stamp": "20261129T124557Z",
    "venue_tries": 1
   }
  },
