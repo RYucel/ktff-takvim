@@ -3,18 +3,19 @@ VERSION:2.0
 PRODID:-//ktff-takvim//TR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Çello Dikmen Gücü SK İlk Yarı Fikstürü
-X-WR-CALDESC:Çello Dikmen Gücü SK İlk Yarı maçları. Kaynak: ktff.org
+X-WR-CALNAME:Çello Dikmen Gücü SK Devre Arası Fikstürü
+X-WR-CALDESC:Çello Dikmen Gücü SK Devre Arası maçları. Kaynak: ktff.o
+ rg
 X-WR-TIMEZONE:Europe/Nicosia
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:ktff-25524@ktff-takvim
-DTSTAMP:20261129T121557Z
-SEQUENCE:4
+DTSTAMP:20261129T130105Z
+SEQUENCE:5
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:⚽ Çello Dikmen Gücü SK İlk Yarı 1–0 Akdoğan SK
+SUMMARY:⚽ Çello Dikmen Gücü SK Devre Arası 1–0 Akdoğan SK
 DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25524\n📍 Dikmen
   Dr. Fazıl Küçük Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https:/
  /ktff.org/maclar/25524
@@ -24,14 +25,14 @@ STATUS:CONFIRMED
 LOCATION:Dikmen Dr. Fazıl Küçük Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Çello Dikmen Gücü SK İlk Yarı
-  1–0 Akdoğan SK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Çello Dikmen Gücü SK Devre Aras
+ ı 1–0 Akdoğan SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Çello Dikmen Gücü SK
-  İlk Yarı 1–0 Akdoğan SK
+  Devre Arası 1–0 Akdoğan SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

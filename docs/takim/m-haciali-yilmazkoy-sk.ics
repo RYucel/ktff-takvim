@@ -270,11 +270,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25526@ktff-takvim
-DTSTAMP:20261129T120108Z
-SEQUENCE:3
+DTSTAMP:20261129T130105Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:⚽ Maraş GSK İlk Yarı 0–0 M. Hacıali Yılmazköy SK
+SUMMARY:⚽ Maraş GSK Devre Arası 0–0 M. Hacıali Yılmazköy SK
 DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25526\n📍 Maraş
   Necip Halil Kartal Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://
  ktff.org/maclar/25526
@@ -284,14 +284,14 @@ STATUS:CONFIRMED
 LOCATION:Maraş Necip Halil Kartal Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Maraş GSK İlk Yarı 0–0 M. Hac
- ıali Yılmazköy SK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Maraş GSK Devre Arası 0–0 M. H
+ acıali Yılmazköy SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Maraş GSK İlk Yarı 0
- –0 M. Hacıali Yılmazköy SK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Maraş GSK Devre Arası
+  0–0 M. Hacıali Yılmazköy SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

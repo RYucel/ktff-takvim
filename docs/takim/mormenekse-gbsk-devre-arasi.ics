@@ -3,18 +3,18 @@ VERSION:2.0
 PRODID:-//ktff-takvim//TR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Mormenekşe GBSK İlk Yarı Fikstürü
-X-WR-CALDESC:Mormenekşe GBSK İlk Yarı maçları. Kaynak: ktff.org
+X-WR-CALNAME:Mormenekşe GBSK Devre Arası Fikstürü
+X-WR-CALDESC:Mormenekşe GBSK Devre Arası maçları. Kaynak: ktff.org
 X-WR-TIMEZONE:Europe/Nicosia
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:ktff-25521@ktff-takvim
-DTSTAMP:20261129T124557Z
-SEQUENCE:5
+DTSTAMP:20261129T130105Z
+SEQUENCE:6
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:⚽ Mormenekşe GBSK İlk Yarı 2–1 Göçmenköy İYSK
+SUMMARY:⚽ Mormenekşe GBSK Devre Arası 2–1 Göçmenköy İYSK
 DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25521\n📍 Mormen
  ekşe Cemal Balses Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://k
  tff.org/maclar/25521
@@ -24,14 +24,14 @@ STATUS:CONFIRMED
 LOCATION:Mormenekşe Cemal Balses Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mormenekşe GBSK İlk Yarı 2–1 
- Göçmenköy İYSK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mormenekşe GBSK Devre Arası 2–
+ 1 Göçmenköy İYSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mormenekşe GBSK İlk Y
- arı 2–1 Göçmenköy İYSK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mormenekşe GBSK Devre 
+ Arası 2–1 Göçmenköy İYSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
