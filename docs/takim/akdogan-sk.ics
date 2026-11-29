@@ -292,28 +292,27 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25524@ktff-takvim
-DTSTAMP:20261129T133102Z
-SEQUENCE:7
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:⚽ Çello Dikmen Gücü SK İkinci Yarı 1–1 Akdoğan SK
+DTSTAMP:20261129T140114Z
+SEQUENCE:8
+DTSTART:20261129T120000Z
+DTEND:20261129T135000Z
+SUMMARY:⚽ Çello Dikmen Gücü SK 1–1 Akdoğan SK
 DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25524\n📍 Dikmen
-  Dr. Fazıl Küçük Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https:/
- /ktff.org/maclar/25524
+  Dr. Fazıl Küçük Stadı\n🔗 https://ktff.org/maclar/25524
 URL:https://ktff.org/maclar/25524
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Dikmen Dr. Fazıl Küçük Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Çello Dikmen Gücü SK İkinci Ya
- rı 1–1 Akdoğan SK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Çello Dikmen Gücü SK 1–1 Akdo
+ ğan SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Çello Dikmen Gücü SK
-  İkinci Yarı 1–1 Akdoğan SK
+  1–1 Akdoğan SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
