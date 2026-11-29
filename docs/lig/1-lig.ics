@@ -2022,11 +2022,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25521@ktff-takvim
-DTSTAMP:20261129T131544Z
-SEQUENCE:7
+DTSTAMP:20261129T133102Z
+SEQUENCE:8
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:⚽ Mormenekşe GBSK İkinci Yarı 2–1 Göçmenköy İYSK
+SUMMARY:⚽ Mormenekşe GBSK İkinci Yarı 3–2 Göçmenköy İYSK
 DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25521\n📍 Mormen
  ekşe Cemal Balses Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://k
  tff.org/maclar/25521
@@ -2036,24 +2036,24 @@ STATUS:CONFIRMED
 LOCATION:Mormenekşe Cemal Balses Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mormenekşe GBSK İkinci Yarı 2
- –1 Göçmenköy İYSK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mormenekşe GBSK İkinci Yarı 3
+ –2 Göçmenköy İYSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mormenekşe GBSK İkinc
- i Yarı 2–1 Göçmenköy İYSK
+ i Yarı 3–2 Göçmenköy İYSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25523@ktff-takvim
-DTSTAMP:20261129T131544Z
-SEQUENCE:6
+DTSTAMP:20261129T133102Z
+SEQUENCE:7
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:⚽ Gönyeli SK İkinci Yarı 2–1 Geçitkale GSK
+SUMMARY:⚽ Gönyeli SK İkinci Yarı 4–1 Geçitkale GSK
 DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25523\n📍 Gönye
  li Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://ktff.org/maclar/2
  5523
@@ -2063,24 +2063,24 @@ STATUS:CONFIRMED
 LOCATION:Gönyeli Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Gönyeli SK İkinci Yarı 2–1 Ge
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Gönyeli SK İkinci Yarı 4–1 Ge
  çitkale GSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Gönyeli SK İkinci Yar
- ı 2–1 Geçitkale GSK
+ ı 4–1 Geçitkale GSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25524@ktff-takvim
-DTSTAMP:20261129T131544Z
-SEQUENCE:6
+DTSTAMP:20261129T133102Z
+SEQUENCE:7
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:⚽ Çello Dikmen Gücü SK İkinci Yarı 1–0 Akdoğan SK
+SUMMARY:⚽ Çello Dikmen Gücü SK İkinci Yarı 1–1 Akdoğan SK
 DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25524\n📍 Dikmen
   Dr. Fazıl Küçük Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https:/
  /ktff.org/maclar/25524
@@ -2091,13 +2091,13 @@ LOCATION:Dikmen Dr. Fazıl Küçük Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Çello Dikmen Gücü SK İkinci Ya
- rı 1–0 Akdoğan SK
+ rı 1–1 Akdoğan SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Çello Dikmen Gücü SK
-  İkinci Yarı 1–0 Akdoğan SK
+  İkinci Yarı 1–1 Akdoğan SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
@@ -2157,11 +2157,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25527@ktff-takvim
-DTSTAMP:20261129T131544Z
-SEQUENCE:8
+DTSTAMP:20261129T133102Z
+SEQUENCE:9
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:⚽ Karaoğlanoğlu SK İkinci Yarı 3–2 Yeniboğaziçi DSK
+SUMMARY:⚽ Karaoğlanoğlu SK İkinci Yarı 3–3 Yeniboğaziçi DSK
 DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25527\n📍 Karao
  ğlanoğlu Orhan Dural Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https
  ://ktff.org/maclar/25527
@@ -2172,13 +2172,13 @@ LOCATION:Karaoğlanoğlu Orhan Dural Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Karaoğlanoğlu SK İkinci Yarı 3
- –2 Yeniboğaziçi DSK
+ –3 Yeniboğaziçi DSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Karaoğlanoğlu SK İki
- nci Yarı 3–2 Yeniboğaziçi DSK
+ nci Yarı 3–3 Yeniboğaziçi DSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

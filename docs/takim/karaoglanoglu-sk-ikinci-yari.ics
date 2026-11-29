@@ -10,11 +10,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:ktff-25527@ktff-takvim
-DTSTAMP:20261129T131544Z
-SEQUENCE:8
+DTSTAMP:20261129T133102Z
+SEQUENCE:9
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:⚽ Karaoğlanoğlu SK İkinci Yarı 3–2 Yeniboğaziçi DSK
+SUMMARY:⚽ Karaoğlanoğlu SK İkinci Yarı 3–3 Yeniboğaziçi DSK
 DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25527\n📍 Karao
  ğlanoğlu Orhan Dural Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https
  ://ktff.org/maclar/25527
@@ -25,13 +25,13 @@ LOCATION:Karaoğlanoğlu Orhan Dural Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Karaoğlanoğlu SK İkinci Yarı 3
- –2 Yeniboğaziçi DSK
+ –3 Yeniboğaziçi DSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Karaoğlanoğlu SK İki
- nci Yarı 3–2 Yeniboğaziçi DSK
+ nci Yarı 3–3 Yeniboğaziçi DSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
