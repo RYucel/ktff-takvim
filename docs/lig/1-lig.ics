@@ -2022,78 +2022,136 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25521@ktff-takvim
-DTSTAMP:20261120T110107Z
-SEQUENCE:2
-DTSTART:20261129T120000Z
-DTEND:20261129T135000Z
-SUMMARY:⚽ Mormenekşe GBSK – Göçmenköy İYSK
+DTSTAMP:20261129T120108Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:⚽ Mormenekşe GBSK İlk Yarı 0–0 Göçmenköy İYSK
 DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25521\n📍 Mormen
- ekşe Cemal Balses Stadı\n🔗 https://ktff.org/maclar/25521
+ ekşe Cemal Balses Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://k
+ tff.org/maclar/25521
 URL:https://ktff.org/maclar/25521
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Mormenekşe Cemal Balses Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mormenekşe GBSK – Göçmenköy 
- İYSK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mormenekşe GBSK İlk Yarı 0–0 
+ Göçmenköy İYSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mormenekşe GBSK – G
- öçmenköy İYSK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mormenekşe GBSK İlk Y
+ arı 0–0 Göçmenköy İYSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25523@ktff-takvim
-DTSTAMP:20261120T110107Z
-SEQUENCE:2
-DTSTART:20261129T120000Z
-DTEND:20261129T135000Z
-SUMMARY:⚽ Gönyeli SK – Geçitkale GSK
+DTSTAMP:20261129T120108Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:⚽ Gönyeli SK İlk Yarı 0–0 Geçitkale GSK
 DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25523\n📍 Gönye
- li Stadı\n🔗 https://ktff.org/maclar/25523
+ li Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://ktff.org/maclar/2
+ 5523
 URL:https://ktff.org/maclar/25523
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Gönyeli Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Gönyeli SK – Geçitkale GSK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Gönyeli SK İlk Yarı 0–0 Geçi
+ tkale GSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Gönyeli SK – Geçitk
- ale GSK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Gönyeli SK İlk Yarı 
+ 0–0 Geçitkale GSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25524@ktff-takvim
-DTSTAMP:20261120T110107Z
-SEQUENCE:2
-DTSTART:20261129T120000Z
-DTEND:20261129T135000Z
-SUMMARY:⚽ Çello Dikmen Gücü SK – Akdoğan SK
+DTSTAMP:20261129T120108Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:⚽ Çello Dikmen Gücü SK İlk Yarı 0–0 Akdoğan SK
 DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25524\n📍 Dikmen
-  Dr. Fazıl Küçük Stadı\n🔗 https://ktff.org/maclar/25524
+  Dr. Fazıl Küçük Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https:/
+ /ktff.org/maclar/25524
 URL:https://ktff.org/maclar/25524
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Dikmen Dr. Fazıl Küçük Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Çello Dikmen Gücü SK – Akdoğ
- an SK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Çello Dikmen Gücü SK İlk Yarı
+  0–0 Akdoğan SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Çello Dikmen Gücü SK
-  – Akdoğan SK
+  İlk Yarı 0–0 Akdoğan SK
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ktff-25526@ktff-takvim
+DTSTAMP:20261129T120108Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:⚽ Maraş GSK İlk Yarı 0–0 M. Hacıali Yılmazköy SK
+DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25526\n📍 Maraş
+  Necip Halil Kartal Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://
+ ktff.org/maclar/25526
+URL:https://ktff.org/maclar/25526
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Maraş Necip Halil Kartal Stadı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Maraş GSK İlk Yarı 0–0 M. Hac
+ ıali Yılmazköy SK
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Maraş GSK İlk Yarı 0
+ –0 M. Hacıali Yılmazköy SK
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ktff-25527@ktff-takvim
+DTSTAMP:20261129T120108Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:⚽ Karaoğlanoğlu SK İlk Yarı 0–0 Yeniboğaziçi DSK
+DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25527\n📍 Karao
+ ğlanoğlu Orhan Dural Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https
+ ://ktff.org/maclar/25527
+URL:https://ktff.org/maclar/25527
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Karaoğlanoğlu Orhan Dural Stadı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Karaoğlanoğlu SK İlk Yarı 0–
+ 0 Yeniboğaziçi DSK
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Karaoğlanoğlu SK İlk
+  Yarı 0–0 Yeniboğaziçi DSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
@@ -2120,58 +2178,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Lapta Türk Birliği SK
   – Düzkaya KOSK
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ktff-25526@ktff-takvim
-DTSTAMP:20261120T110107Z
-SEQUENCE:2
-DTSTART:20261129T120000Z
-DTEND:20261129T135000Z
-SUMMARY:⚽ Maraş GSK – M. Hacıali Yılmazköy SK
-DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25526\n📍 Maraş
-  Necip Halil Kartal Stadı\n🔗 https://ktff.org/maclar/25526
-URL:https://ktff.org/maclar/25526
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Maraş Necip Halil Kartal Stadı
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Maraş GSK – M. Hacıali Yılmaz
- köy SK
-TRIGGER:-PT2H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Maraş GSK – M. Hacı
- ali Yılmazköy SK
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ktff-25527@ktff-takvim
-DTSTAMP:20261120T110107Z
-SEQUENCE:2
-DTSTART:20261129T120000Z
-DTEND:20261129T135000Z
-SUMMARY:⚽ Karaoğlanoğlu SK – Yeniboğaziçi DSK
-DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25527\n📍 Karao
- ğlanoğlu Orhan Dural Stadı\n🔗 https://ktff.org/maclar/25527
-URL:https://ktff.org/maclar/25527
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Karaoğlanoğlu Orhan Dural Stadı
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Karaoğlanoğlu SK – Yeniboğazi
- çi DSK
-TRIGGER:-PT2H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Karaoğlanoğlu SK – 
- Yeniboğaziçi DSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
