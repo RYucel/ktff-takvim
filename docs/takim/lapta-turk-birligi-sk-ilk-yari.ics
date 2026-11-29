@@ -10,11 +10,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:ktff-25525@ktff-takvim
-DTSTAMP:20261129T121557Z
-SEQUENCE:3
+DTSTAMP:20261129T123058Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:⚽ Lapta Türk Birliği SK İlk Yarı 1–0 Düzkaya KOSK
+SUMMARY:⚽ Lapta Türk Birliği SK İlk Yarı 2–0 Düzkaya KOSK
 DESCRIPTION:🏆 AKSA 1. Lig · 12. Hafta\n🔢 Maç No: 25525\n📍 Lapta 
  Şht. Şevket Kadir Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://
  ktff.org/maclar/25525
@@ -25,13 +25,13 @@ LOCATION:Lapta Şht. Şevket Kadir Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Lapta Türk Birliği SK İlk Yarı
-  1–0 Düzkaya KOSK
+  2–0 Düzkaya KOSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Lapta Türk Birliği SK
-  İlk Yarı 1–0 Düzkaya KOSK
+  İlk Yarı 2–0 Düzkaya KOSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
