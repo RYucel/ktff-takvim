@@ -1733,15 +1733,15 @@
   "week": 14,
   "home": "Cihangir GSK",
   "away": "Mağusa Türk Gücü",
-  "date": "2026-12-13",
+  "date": "2026-12-12",
   "time": "14:00",
   "home_score": null,
   "away_score": null,
   "status": null,
   "venue": "Cihangir Stadı",
-  "rev": 2,
+  "rev": 3,
   "extra": {
-   "stamp": "20261121T095437Z",
+   "stamp": "20261203T093106Z",
    "venue_tries": 1
   }
  },
@@ -1751,15 +1751,15 @@
   "week": 14,
   "home": "Doğan Türk Birliği",
   "away": "Çetinkaya TSK",
-  "date": "2026-12-13",
+  "date": "2026-12-12",
   "time": "14:00",
   "home_score": null,
   "away_score": null,
   "status": null,
   "venue": "Girne 20 Temmuz Mete Adanır Stadı",
-  "rev": 2,
+  "rev": 3,
   "extra": {
-   "stamp": "20261121T095437Z",
+   "stamp": "20261203T093106Z",
    "venue_tries": 1
   }
  },
@@ -3533,15 +3533,15 @@
   "week": 14,
   "home": "Türk Ocağı Limasol SK",
   "away": "Lefke TSK",
-  "date": "2026-12-12",
-  "time": "14:00",
+  "date": "2026-12-11",
+  "time": "19:00",
   "home_score": null,
   "away_score": null,
   "status": null,
   "venue": "Girne 20 Temmuz Mete Adanır Stadı",
-  "rev": 2,
+  "rev": 3,
   "extra": {
-   "stamp": "20261121T095447Z",
+   "stamp": "20261203T093109Z",
    "venue_tries": 1
   }
  },
