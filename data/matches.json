@@ -1661,15 +1661,15 @@
   "week": 14,
   "home": "Dumlupınar TSK",
   "away": "Değirmenlik SK",
-  "date": "2026-12-12",
-  "time": "14:00",
+  "date": "2026-12-14",
+  "time": "18:00",
   "home_score": null,
   "away_score": null,
   "status": null,
   "venue": "Gazimağusa Dr. Fazıl Küçük Stadı",
-  "rev": 2,
+  "rev": 3,
   "extra": {
-   "stamp": "20261121T095437Z",
+   "stamp": "20261203T110115Z",
    "venue_tries": 1
   }
  },
@@ -1680,14 +1680,14 @@
   "home": "China Bazaar Gençlik Gücü TSK",
   "away": "Karşıyaka SK",
   "date": "2026-12-11",
-  "time": "19:00",
+  "time": "18:00",
   "home_score": null,
   "away_score": null,
   "status": null,
   "venue": "Lefkoşa Atatürk Stadı",
-  "rev": 2,
+  "rev": 3,
   "extra": {
-   "stamp": "20261121T095437Z",
+   "stamp": "20261203T110115Z",
    "venue_tries": 1
   }
  },
@@ -3534,14 +3534,14 @@
   "home": "Türk Ocağı Limasol SK",
   "away": "Lefke TSK",
   "date": "2026-12-11",
-  "time": "19:00",
+  "time": "18:00",
   "home_score": null,
   "away_score": null,
   "status": null,
   "venue": "Girne 20 Temmuz Mete Adanır Stadı",
-  "rev": 3,
+  "rev": 4,
   "extra": {
-   "stamp": "20261203T093109Z",
+   "stamp": "20261203T110118Z",
    "venue_tries": 1
   }
  },
