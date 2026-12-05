@@ -10,11 +10,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:ktff-25413@ktff-takvim
-DTSTAMP:20261205T120102Z
-SEQUENCE:3
+DTSTAMP:20261205T121545Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Değirmenlik SK İlk Yarı 0–0 China Bazaar Gençlik Gücü T
+SUMMARY:⚽ Değirmenlik SK İlk Yarı 1–0 China Bazaar Gençlik Gücü T
  SK
 DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25413\n📍 De
  ğirmenlik Sadık Cemil Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 http
@@ -25,14 +25,14 @@ STATUS:CONFIRMED
 LOCATION:Değirmenlik Sadık Cemil Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Değirmenlik SK İlk Yarı 0–0 C
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Değirmenlik SK İlk Yarı 1–0 C
  hina Bazaar Gençlik Gücü TSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Değirmenlik SK İlk Ya
- rı 0–0 China Bazaar Gençlik Gücü TSK
+ rı 1–0 China Bazaar Gençlik Gücü TSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

@@ -296,27 +296,28 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25529@ktff-takvim
-DTSTAMP:20261120T110107Z
-SEQUENCE:2
-DTSTART:20261205T120000Z
-DTEND:20261205T135000Z
-SUMMARY:⚽ Göçmenköy İYSK – Türk Ocağı Limasol SK
+DTSTAMP:20261205T121548Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:⚽ Göçmenköy İYSK İlk Yarı 0–0 Türk Ocağı Limasol SK
 DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25529\n📍 Göçm
- enköy Stadı\n🔗 https://ktff.org/maclar/25529
+ enköy Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://ktff.org/macl
+ ar/25529
 URL:https://ktff.org/maclar/25529
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Göçmenköy Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Göçmenköy İYSK – Türk Ocağ
- ı Limasol SK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Göçmenköy İYSK İlk Yarı 0–
+ 0 Türk Ocağı Limasol SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Göçmenköy İYSK – 
- Türk Ocağı Limasol SK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Göçmenköy İYSK İlk
+  Yarı 0–0 Türk Ocağı Limasol SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

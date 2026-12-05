@@ -2206,11 +2206,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25413@ktff-takvim
-DTSTAMP:20261205T120102Z
-SEQUENCE:3
+DTSTAMP:20261205T121545Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Değirmenlik SK İlk Yarı 0–0 China Bazaar Gençlik Gücü T
+SUMMARY:⚽ Değirmenlik SK İlk Yarı 1–0 China Bazaar Gençlik Gücü T
  SK
 DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25413\n📍 De
  ğirmenlik Sadık Cemil Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 http
@@ -2221,14 +2221,41 @@ STATUS:CONFIRMED
 LOCATION:Değirmenlik Sadık Cemil Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Değirmenlik SK İlk Yarı 0–0 C
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Değirmenlik SK İlk Yarı 1–0 C
  hina Bazaar Gençlik Gücü TSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Değirmenlik SK İlk Ya
- rı 0–0 China Bazaar Gençlik Gücü TSK
+ rı 1–0 China Bazaar Gençlik Gücü TSK
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ktff-25414@ktff-takvim
+DTSTAMP:20261205T121545Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:⚽ Karşıyaka SK İlk Yarı 0–1 Aslanköy GSD
+DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25414\n📍 Ka
+ rşıyaka Şampiyon Melekler Stadı\n⏰ Saat henüz açıklanmadı.\n🔗
+  https://ktff.org/maclar/25414
+URL:https://ktff.org/maclar/25414
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Karşıyaka Şampiyon Melekler Stadı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Karşıyaka SK İlk Yarı 0–1 As
+ lanköy GSD
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Karşıyaka SK İlk Yar
+ ı 0–1 Aslanköy GSD
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
@@ -2283,31 +2310,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Esentepe KSKK İlk Yar
  ı 0–0 Cihangir GSK
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ktff-25414@ktff-takvim
-DTSTAMP:20261120T110104Z
-SEQUENCE:2
-DTSTART:20261205T120000Z
-DTEND:20261205T135000Z
-SUMMARY:⚽ Karşıyaka SK – Aslanköy GSD
-DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25414\n📍 Ka
- rşıyaka Şampiyon Melekler Stadı\n🔗 https://ktff.org/maclar/25414
-URL:https://ktff.org/maclar/25414
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Karşıyaka Şampiyon Melekler Stadı
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Karşıyaka SK – Aslanköy GSD
-TRIGGER:-PT2H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Karşıyaka SK – Asla
- nköy GSD
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

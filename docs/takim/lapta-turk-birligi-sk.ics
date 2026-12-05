@@ -296,27 +296,29 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25533@ktff-takvim
-DTSTAMP:20261120T110107Z
-SEQUENCE:2
-DTSTART:20261205T120000Z
-DTEND:20261205T135000Z
-SUMMARY:⚽ M. Hacıali Yılmazköy SK – Lapta Türk Birliği SK
+DTSTAMP:20261205T121548Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:⚽ M. Hacıali Yılmazköy SK İlk Yarı 0–1 Lapta Türk Birliğ
+ i SK
 DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25533\n📍 Yılma
- zköy Mustafa Üçöz Stadı\n🔗 https://ktff.org/maclar/25533
+ zköy Mustafa Üçöz Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https:
+ //ktff.org/maclar/25533
 URL:https://ktff.org/maclar/25533
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Yılmazköy Mustafa Üçöz Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ M. Hacıali Yılmazköy SK – Lap
- ta Türk Birliği SK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ M. Hacıali Yılmazköy SK İlk Ya
+ rı 0–1 Lapta Türk Birliği SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ M. Hacıali Yılmazköy
-  SK – Lapta Türk Birliği SK
+  SK İlk Yarı 0–1 Lapta Türk Birliği SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
