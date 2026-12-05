@@ -3,19 +3,19 @@ VERSION:2.0
 PRODID:-//ktff-takvim//TR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Küçük Kaymaklı TSK Devre Arası Fikstürü
-X-WR-CALDESC:Küçük Kaymaklı TSK Devre Arası maçları. Kaynak: ktff.or
- g
+X-WR-CALNAME:Küçük Kaymaklı TSK İkinci Yarı Fikstürü
+X-WR-CALDESC:Küçük Kaymaklı TSK İkinci Yarı maçları. Kaynak: ktff.o
+ rg
 X-WR-TIMEZONE:Europe/Nicosia
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:ktff-25411@ktff-takvim
-DTSTAMP:20261205T130101Z
-SEQUENCE:5
+DTSTAMP:20261205T131543Z
+SEQUENCE:6
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Küçük Kaymaklı TSK Devre Arası 2–0 Dumlupınar TSK
+SUMMARY:⚽ Küçük Kaymaklı TSK İkinci Yarı 2–0 Dumlupınar TSK
 DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25411\n📍 K
  üçük Kaymaklı Şht. Hüseyin Ruso Stadı\n⏰ Saat henüz açıklanmad
  ı.\n🔗 https://ktff.org/maclar/25411
@@ -25,14 +25,14 @@ STATUS:CONFIRMED
 LOCATION:Küçük Kaymaklı Şht. Hüseyin Ruso Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Küçük Kaymaklı TSK Devre Aras
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Küçük Kaymaklı TSK İkinci Yar
  ı 2–0 Dumlupınar TSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Küçük Kaymaklı TSK 
- Devre Arası 2–0 Dumlupınar TSK
+ İkinci Yarı 2–0 Dumlupınar TSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

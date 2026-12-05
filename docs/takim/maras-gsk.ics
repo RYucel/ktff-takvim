@@ -290,11 +290,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25534@ktff-takvim
-DTSTAMP:20261205T130104Z
-SEQUENCE:5
+DTSTAMP:20261205T131546Z
+SEQUENCE:6
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Yeniboğaziçi DSK Devre Arası 0–1 Maraş GSK
+SUMMARY:⚽ Yeniboğaziçi DSK İkinci Yarı 0–2 Maraş GSK
 DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25534\n📍 Yenibo
  ğaziçi Osman Ergün Mehmet Stadı\n⏰ Saat henüz açıklanmadı.\n🔗
   https://ktff.org/maclar/25534
@@ -304,14 +304,14 @@ STATUS:CONFIRMED
 LOCATION:Yeniboğaziçi Osman Ergün Mehmet Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Yeniboğaziçi DSK Devre Arası 0
- –1 Maraş GSK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Yeniboğaziçi DSK İkinci Yarı 0
+ –2 Maraş GSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Yeniboğaziçi DSK Devr
- e Arası 0–1 Maraş GSK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Yeniboğaziçi DSK İki
+ nci Yarı 0–2 Maraş GSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
