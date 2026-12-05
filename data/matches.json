@@ -1574,12 +1574,12 @@
   "date": "2026-12-05",
   "time": null,
   "home_score": 0,
-  "away_score": 1,
+  "away_score": 2,
   "status": null,
   "venue": "Karşıyaka Şampiyon Melekler Stadı",
-  "rev": 3,
+  "rev": 4,
   "extra": {
-   "stamp": "20261205T121545Z",
+   "stamp": "20261205T123055Z",
    "venue_tries": 1
   }
  },
@@ -1591,13 +1591,13 @@
   "away": "Alsancak Yeşilova SK",
   "date": "2026-12-05",
   "time": null,
-  "home_score": 0,
-  "away_score": 0,
+  "home_score": 1,
+  "away_score": 1,
   "status": null,
   "venue": "Paşaköy Hasan Onalt Stadı",
-  "rev": 3,
+  "rev": 4,
   "extra": {
-   "stamp": "20261205T120102Z",
+   "stamp": "20261205T123055Z",
    "venue_tries": 1
   }
  },
@@ -3410,12 +3410,12 @@
   "date": "2026-12-05",
   "time": null,
   "home_score": 0,
-  "away_score": 0,
+  "away_score": 1,
   "status": null,
   "venue": "Lefke 16 Ağustos Stadı",
-  "rev": 3,
+  "rev": 4,
   "extra": {
-   "stamp": "20261205T120105Z",
+   "stamp": "20261205T123058Z",
    "venue_tries": 1
   }
  },
@@ -3428,12 +3428,12 @@
   "date": "2026-12-05",
   "time": null,
   "home_score": 0,
-  "away_score": 0,
+  "away_score": 1,
   "status": null,
   "venue": "Göçmenköy Stadı",
-  "rev": 3,
+  "rev": 4,
   "extra": {
-   "stamp": "20261205T121548Z",
+   "stamp": "20261205T123058Z",
    "venue_tries": 1
   }
  },
@@ -3445,13 +3445,13 @@
   "away": "Gönyeli SK",
   "date": "2026-12-05",
   "time": null,
-  "home_score": 0,
+  "home_score": 2,
   "away_score": 0,
   "status": null,
   "venue": "Akdoğan Özgürlük Stadı",
-  "rev": 3,
+  "rev": 4,
   "extra": {
-   "stamp": "20261205T120105Z",
+   "stamp": "20261205T123058Z",
    "venue_tries": 1
   }
  },
@@ -3463,13 +3463,13 @@
   "away": "Çello Dikmen Gücü SK",
   "date": "2026-12-05",
   "time": null,
-  "home_score": 1,
+  "home_score": 2,
   "away_score": 0,
   "status": null,
   "venue": "Çatalköy Nihat Bağcıer Stadı",
-  "rev": 4,
+  "rev": 5,
   "extra": {
-   "stamp": "20261205T121548Z",
+   "stamp": "20261205T123058Z",
    "venue_tries": 1
   }
  },
@@ -3518,12 +3518,12 @@
   "date": "2026-12-05",
   "time": null,
   "home_score": 1,
-  "away_score": 0,
+  "away_score": 1,
   "status": null,
   "venue": "Karaoğlanoğlu Orhan Dural Stadı",
-  "rev": 3,
+  "rev": 4,
   "extra": {
-   "stamp": "20261205T121548Z",
+   "stamp": "20261205T123058Z",
    "venue_tries": 1
   }
  },

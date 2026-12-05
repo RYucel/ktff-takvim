@@ -2234,11 +2234,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25414@ktff-takvim
-DTSTAMP:20261205T121545Z
-SEQUENCE:3
+DTSTAMP:20261205T123055Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Karşıyaka SK İlk Yarı 0–1 Aslanköy GSD
+SUMMARY:⚽ Karşıyaka SK İlk Yarı 0–2 Aslanköy GSD
 DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25414\n📍 Ka
  rşıyaka Şampiyon Melekler Stadı\n⏰ Saat henüz açıklanmadı.\n🔗
   https://ktff.org/maclar/25414
@@ -2248,24 +2248,24 @@ STATUS:CONFIRMED
 LOCATION:Karşıyaka Şampiyon Melekler Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Karşıyaka SK İlk Yarı 0–1 As
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Karşıyaka SK İlk Yarı 0–2 As
  lanköy GSD
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Karşıyaka SK İlk Yar
- ı 0–1 Aslanköy GSD
+ ı 0–2 Aslanköy GSD
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25415@ktff-takvim
-DTSTAMP:20261205T120102Z
-SEQUENCE:3
+DTSTAMP:20261205T123055Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Mesarya SK İlk Yarı 0–0 Alsancak Yeşilova SK
+SUMMARY:⚽ Mesarya SK İlk Yarı 1–1 Alsancak Yeşilova SK
 DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25415\n📍 Pa
  şaköy Hasan Onalt Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://
  ktff.org/maclar/25415
@@ -2275,14 +2275,14 @@ STATUS:CONFIRMED
 LOCATION:Paşaköy Hasan Onalt Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mesarya SK İlk Yarı 0–0 Alsanc
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mesarya SK İlk Yarı 1–1 Alsanc
  ak Yeşilova SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mesarya SK İlk Yarı 0
- –0 Alsancak Yeşilova SK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mesarya SK İlk Yarı 1
+ –1 Alsancak Yeşilova SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
