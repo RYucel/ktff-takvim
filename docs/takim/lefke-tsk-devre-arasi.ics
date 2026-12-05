@@ -3,18 +3,18 @@ VERSION:2.0
 PRODID:-//ktff-takvim//TR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Lefke TSK İlk Yarı Fikstürü
-X-WR-CALDESC:Lefke TSK İlk Yarı maçları. Kaynak: ktff.org
+X-WR-CALNAME:Lefke TSK Devre Arası Fikstürü
+X-WR-CALDESC:Lefke TSK Devre Arası maçları. Kaynak: ktff.org
 X-WR-TIMEZONE:Europe/Nicosia
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:ktff-25528@ktff-takvim
-DTSTAMP:20261205T124545Z
-SEQUENCE:5
+DTSTAMP:20261205T130104Z
+SEQUENCE:6
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Lefke TSK İlk Yarı 1–1 Mormenekşe GBSK
+SUMMARY:⚽ Lefke TSK Devre Arası 1–1 Mormenekşe GBSK
 DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25528\n📍 Lefke 
  16 Ağustos Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://ktff.org
  /maclar/25528
@@ -24,14 +24,14 @@ STATUS:CONFIRMED
 LOCATION:Lefke 16 Ağustos Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Lefke TSK İlk Yarı 1–1 Mormene
- kşe GBSK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Lefke TSK Devre Arası 1–1 Morme
+ nekşe GBSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Lefke TSK İlk Yarı 1
- –1 Mormenekşe GBSK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Lefke TSK Devre Arası 
+ 1–1 Mormenekşe GBSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

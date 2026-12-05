@@ -1515,17 +1515,17 @@
   "match_no": 25411,
   "league": "super-lig",
   "week": 13,
-  "home": "Küçük Kaymaklı TSK İlk Yarı",
+  "home": "Küçük Kaymaklı TSK Devre Arası",
   "away": "Dumlupınar TSK",
   "date": "2026-12-05",
   "time": null,
-  "home_score": 1,
+  "home_score": 2,
   "away_score": 0,
   "status": null,
   "venue": "Küçük Kaymaklı Şht. Hüseyin Ruso Stadı",
-  "rev": 4,
+  "rev": 5,
   "extra": {
-   "stamp": "20261205T124542Z",
+   "stamp": "20261205T130101Z",
    "venue_tries": 1
   }
  },
@@ -1551,7 +1551,7 @@
   "match_no": 25413,
   "league": "super-lig",
   "week": 13,
-  "home": "Değirmenlik SK İlk Yarı",
+  "home": "Değirmenlik SK Devre Arası",
   "away": "China Bazaar Gençlik Gücü TSK",
   "date": "2026-12-05",
   "time": null,
@@ -1559,9 +1559,9 @@
   "away_score": 0,
   "status": null,
   "venue": "Değirmenlik Sadık Cemil Stadı",
-  "rev": 4,
+  "rev": 5,
   "extra": {
-   "stamp": "20261205T121545Z",
+   "stamp": "20261205T130101Z",
    "venue_tries": 1
   }
  },
@@ -1569,7 +1569,7 @@
   "match_no": 25414,
   "league": "super-lig",
   "week": 13,
-  "home": "Karşıyaka SK İlk Yarı",
+  "home": "Karşıyaka SK Devre Arası",
   "away": "Aslanköy GSD",
   "date": "2026-12-05",
   "time": null,
@@ -1577,9 +1577,9 @@
   "away_score": 3,
   "status": null,
   "venue": "Karşıyaka Şampiyon Melekler Stadı",
-  "rev": 5,
+  "rev": 6,
   "extra": {
-   "stamp": "20261205T124542Z",
+   "stamp": "20261205T130101Z",
    "venue_tries": 1
   }
  },
@@ -1587,7 +1587,7 @@
   "match_no": 25415,
   "league": "super-lig",
   "week": 13,
-  "home": "Mesarya SK İlk Yarı",
+  "home": "Mesarya SK İkinci Yarı",
   "away": "Alsancak Yeşilova SK",
   "date": "2026-12-05",
   "time": null,
@@ -1595,9 +1595,9 @@
   "away_score": 2,
   "status": null,
   "venue": "Paşaköy Hasan Onalt Stadı",
-  "rev": 5,
+  "rev": 6,
   "extra": {
-   "stamp": "20261205T124542Z",
+   "stamp": "20261205T130101Z",
    "venue_tries": 1
   }
  },
@@ -1605,7 +1605,7 @@
   "match_no": 25416,
   "league": "super-lig",
   "week": 13,
-  "home": "Esentepe KSKK İlk Yarı",
+  "home": "Esentepe KSKK Devre Arası",
   "away": "Cihangir GSK",
   "date": "2026-12-05",
   "time": null,
@@ -1613,9 +1613,9 @@
   "away_score": 0,
   "status": null,
   "venue": "Esentepe Erdal Barut Stadı",
-  "rev": 3,
+  "rev": 4,
   "extra": {
-   "stamp": "20261205T120102Z",
+   "stamp": "20261205T130101Z",
    "venue_tries": 1
   }
  },
@@ -3405,7 +3405,7 @@
   "match_no": 25528,
   "league": "1-lig",
   "week": 13,
-  "home": "Lefke TSK İlk Yarı",
+  "home": "Lefke TSK Devre Arası",
   "away": "Mormenekşe GBSK",
   "date": "2026-12-05",
   "time": null,
@@ -3413,9 +3413,9 @@
   "away_score": 1,
   "status": null,
   "venue": "Lefke 16 Ağustos Stadı",
-  "rev": 5,
+  "rev": 6,
   "extra": {
-   "stamp": "20261205T124545Z",
+   "stamp": "20261205T130104Z",
    "venue_tries": 1
   }
  },
@@ -3423,7 +3423,7 @@
   "match_no": 25529,
   "league": "1-lig",
   "week": 13,
-  "home": "Göçmenköy İYSK İlk Yarı",
+  "home": "Göçmenköy İYSK Devre Arası",
   "away": "Türk Ocağı Limasol SK",
   "date": "2026-12-05",
   "time": null,
@@ -3431,9 +3431,9 @@
   "away_score": 2,
   "status": null,
   "venue": "Göçmenköy Stadı",
-  "rev": 5,
+  "rev": 6,
   "extra": {
-   "stamp": "20261205T124545Z",
+   "stamp": "20261205T130104Z",
    "venue_tries": 1
   }
  },
@@ -3441,7 +3441,7 @@
   "match_no": 25531,
   "league": "1-lig",
   "week": 13,
-  "home": "Akdoğan SK İlk Yarı",
+  "home": "Akdoğan SK İkinci Yarı",
   "away": "Gönyeli SK",
   "date": "2026-12-05",
   "time": null,
@@ -3449,9 +3449,9 @@
   "away_score": 1,
   "status": null,
   "venue": "Akdoğan Özgürlük Stadı",
-  "rev": 5,
+  "rev": 6,
   "extra": {
-   "stamp": "20261205T124545Z",
+   "stamp": "20261205T130104Z",
    "venue_tries": 1
   }
  },
@@ -3459,7 +3459,7 @@
   "match_no": 25532,
   "league": "1-lig",
   "week": 13,
-  "home": "Düzkaya KOSK İlk Yarı",
+  "home": "Düzkaya KOSK Devre Arası",
   "away": "Çello Dikmen Gücü SK",
   "date": "2026-12-05",
   "time": null,
@@ -3467,9 +3467,9 @@
   "away_score": 0,
   "status": null,
   "venue": "Çatalköy Nihat Bağcıer Stadı",
-  "rev": 5,
+  "rev": 6,
   "extra": {
-   "stamp": "20261205T123058Z",
+   "stamp": "20261205T130104Z",
    "venue_tries": 1
   }
  },
@@ -3477,17 +3477,17 @@
   "match_no": 25533,
   "league": "1-lig",
   "week": 13,
-  "home": "M. Hacıali Yılmazköy SK İlk Yarı",
+  "home": "M. Hacıali Yılmazköy SK Devre Arası",
   "away": "Lapta Türk Birliği SK",
   "date": "2026-12-05",
   "time": null,
-  "home_score": 0,
+  "home_score": 1,
   "away_score": 1,
   "status": null,
   "venue": "Yılmazköy Mustafa Üçöz Stadı",
-  "rev": 3,
+  "rev": 4,
   "extra": {
-   "stamp": "20261205T121548Z",
+   "stamp": "20261205T130104Z",
    "venue_tries": 1
   }
  },
@@ -3495,7 +3495,7 @@
   "match_no": 25534,
   "league": "1-lig",
   "week": 13,
-  "home": "Yeniboğaziçi DSK İlk Yarı",
+  "home": "Yeniboğaziçi DSK Devre Arası",
   "away": "Maraş GSK",
   "date": "2026-12-05",
   "time": null,
@@ -3503,9 +3503,9 @@
   "away_score": 1,
   "status": null,
   "venue": "Yeniboğaziçi Osman Ergün Mehmet Stadı",
-  "rev": 4,
+  "rev": 5,
   "extra": {
-   "stamp": "20261205T124545Z",
+   "stamp": "20261205T130104Z",
    "venue_tries": 1
   }
  },
@@ -3513,7 +3513,7 @@
   "match_no": 25535,
   "league": "1-lig",
   "week": 13,
-  "home": "Karaoğlanoğlu SK İlk Yarı",
+  "home": "Karaoğlanoğlu SK Devre Arası",
   "away": "DND L. Gençler Birliği SK",
   "date": "2026-12-05",
   "time": null,
@@ -3521,9 +3521,9 @@
   "away_score": 1,
   "status": null,
   "venue": "Karaoğlanoğlu Orhan Dural Stadı",
-  "rev": 4,
+  "rev": 5,
   "extra": {
-   "stamp": "20261205T123058Z",
+   "stamp": "20261205T130104Z",
    "venue_tries": 1
   }
  },

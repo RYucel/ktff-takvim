@@ -2177,11 +2177,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25528@ktff-takvim
-DTSTAMP:20261205T124545Z
-SEQUENCE:5
+DTSTAMP:20261205T130104Z
+SEQUENCE:6
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Lefke TSK İlk Yarı 1–1 Mormenekşe GBSK
+SUMMARY:⚽ Lefke TSK Devre Arası 1–1 Mormenekşe GBSK
 DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25528\n📍 Lefke 
  16 Ağustos Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://ktff.org
  /maclar/25528
@@ -2191,24 +2191,24 @@ STATUS:CONFIRMED
 LOCATION:Lefke 16 Ağustos Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Lefke TSK İlk Yarı 1–1 Mormene
- kşe GBSK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Lefke TSK Devre Arası 1–1 Morme
+ nekşe GBSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Lefke TSK İlk Yarı 1
- –1 Mormenekşe GBSK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Lefke TSK Devre Arası 
+ 1–1 Mormenekşe GBSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25529@ktff-takvim
-DTSTAMP:20261205T124545Z
-SEQUENCE:5
+DTSTAMP:20261205T130104Z
+SEQUENCE:6
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Göçmenköy İYSK İlk Yarı 0–2 Türk Ocağı Limasol SK
+SUMMARY:⚽ Göçmenköy İYSK Devre Arası 0–2 Türk Ocağı Limasol SK
 DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25529\n📍 Göçm
  enköy Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://ktff.org/macl
  ar/25529
@@ -2218,24 +2218,24 @@ STATUS:CONFIRMED
 LOCATION:Göçmenköy Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Göçmenköy İYSK İlk Yarı 0–
- 2 Türk Ocağı Limasol SK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Göçmenköy İYSK Devre Arası 0
+ –2 Türk Ocağı Limasol SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Göçmenköy İYSK İlk
-  Yarı 0–2 Türk Ocağı Limasol SK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Göçmenköy İYSK Devr
+ e Arası 0–2 Türk Ocağı Limasol SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25531@ktff-takvim
-DTSTAMP:20261205T124545Z
-SEQUENCE:5
+DTSTAMP:20261205T130104Z
+SEQUENCE:6
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Akdoğan SK İlk Yarı 3–1 Gönyeli SK
+SUMMARY:⚽ Akdoğan SK İkinci Yarı 3–1 Gönyeli SK
 DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25531\n📍 Akdoğ
  an Özgürlük Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://ktff.
  org/maclar/25531
@@ -2245,24 +2245,24 @@ STATUS:CONFIRMED
 LOCATION:Akdoğan Özgürlük Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Akdoğan SK İlk Yarı 3–1 Göny
- eli SK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Akdoğan SK İkinci Yarı 3–1 G
+ önyeli SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Akdoğan SK İlk Yarı 
- 3–1 Gönyeli SK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Akdoğan SK İkinci Yar
+ ı 3–1 Gönyeli SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25532@ktff-takvim
-DTSTAMP:20261205T123058Z
-SEQUENCE:5
+DTSTAMP:20261205T130104Z
+SEQUENCE:6
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Düzkaya KOSK İlk Yarı 2–0 Çello Dikmen Gücü SK
+SUMMARY:⚽ Düzkaya KOSK Devre Arası 2–0 Çello Dikmen Gücü SK
 DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25532\n📍 Çatal
  köy Nihat Bağcıer Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https:/
  /ktff.org/maclar/25532
@@ -2272,25 +2272,25 @@ STATUS:CONFIRMED
 LOCATION:Çatalköy Nihat Bağcıer Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Düzkaya KOSK İlk Yarı 2–0 Çe
- llo Dikmen Gücü SK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Düzkaya KOSK Devre Arası 2–0 
+ Çello Dikmen Gücü SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Düzkaya KOSK İlk Yar
- ı 2–0 Çello Dikmen Gücü SK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Düzkaya KOSK Devre Ara
+ sı 2–0 Çello Dikmen Gücü SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25533@ktff-takvim
-DTSTAMP:20261205T121548Z
-SEQUENCE:3
+DTSTAMP:20261205T130104Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ M. Hacıali Yılmazköy SK İlk Yarı 0–1 Lapta Türk Birliğ
- i SK
+SUMMARY:⚽ M. Hacıali Yılmazköy SK Devre Arası 1–1 Lapta Türk Birli
+ ği SK
 DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25533\n📍 Yılma
  zköy Mustafa Üçöz Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https:
  //ktff.org/maclar/25533
@@ -2300,24 +2300,24 @@ STATUS:CONFIRMED
 LOCATION:Yılmazköy Mustafa Üçöz Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ M. Hacıali Yılmazköy SK İlk Ya
- rı 0–1 Lapta Türk Birliği SK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ M. Hacıali Yılmazköy SK Devre A
+ rası 1–1 Lapta Türk Birliği SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ M. Hacıali Yılmazköy
-  SK İlk Yarı 0–1 Lapta Türk Birliği SK
+  SK Devre Arası 1–1 Lapta Türk Birliği SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25534@ktff-takvim
-DTSTAMP:20261205T124545Z
-SEQUENCE:4
+DTSTAMP:20261205T130104Z
+SEQUENCE:5
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Yeniboğaziçi DSK İlk Yarı 0–1 Maraş GSK
+SUMMARY:⚽ Yeniboğaziçi DSK Devre Arası 0–1 Maraş GSK
 DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25534\n📍 Yenibo
  ğaziçi Osman Ergün Mehmet Stadı\n⏰ Saat henüz açıklanmadı.\n🔗
   https://ktff.org/maclar/25534
@@ -2327,24 +2327,25 @@ STATUS:CONFIRMED
 LOCATION:Yeniboğaziçi Osman Ergün Mehmet Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Yeniboğaziçi DSK İlk Yarı 0–
- 1 Maraş GSK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Yeniboğaziçi DSK Devre Arası 0
+ –1 Maraş GSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Yeniboğaziçi DSK İlk
-  Yarı 0–1 Maraş GSK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Yeniboğaziçi DSK Devr
+ e Arası 0–1 Maraş GSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25535@ktff-takvim
-DTSTAMP:20261205T123058Z
-SEQUENCE:4
+DTSTAMP:20261205T130104Z
+SEQUENCE:5
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Karaoğlanoğlu SK İlk Yarı 1–1 DND L. Gençler Birliği SK
+SUMMARY:⚽ Karaoğlanoğlu SK Devre Arası 1–1 DND L. Gençler Birliği 
+ SK
 DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25535\n📍 Karao
  ğlanoğlu Orhan Dural Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https
  ://ktff.org/maclar/25535
@@ -2354,14 +2355,14 @@ STATUS:CONFIRMED
 LOCATION:Karaoğlanoğlu Orhan Dural Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Karaoğlanoğlu SK İlk Yarı 1–
- 1 DND L. Gençler Birliği SK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Karaoğlanoğlu SK Devre Arası 1
+ –1 DND L. Gençler Birliği SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Karaoğlanoğlu SK İlk
-  Yarı 1–1 DND L. Gençler Birliği SK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Karaoğlanoğlu SK Devr
+ e Arası 1–1 DND L. Gençler Birliği SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

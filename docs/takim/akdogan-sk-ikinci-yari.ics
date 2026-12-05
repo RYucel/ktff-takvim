@@ -3,18 +3,18 @@ VERSION:2.0
 PRODID:-//ktff-takvim//TR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Akdoğan SK İlk Yarı Fikstürü
-X-WR-CALDESC:Akdoğan SK İlk Yarı maçları. Kaynak: ktff.org
+X-WR-CALNAME:Akdoğan SK İkinci Yarı Fikstürü
+X-WR-CALDESC:Akdoğan SK İkinci Yarı maçları. Kaynak: ktff.org
 X-WR-TIMEZONE:Europe/Nicosia
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:ktff-25531@ktff-takvim
-DTSTAMP:20261205T124545Z
-SEQUENCE:5
+DTSTAMP:20261205T130104Z
+SEQUENCE:6
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Akdoğan SK İlk Yarı 3–1 Gönyeli SK
+SUMMARY:⚽ Akdoğan SK İkinci Yarı 3–1 Gönyeli SK
 DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25531\n📍 Akdoğ
  an Özgürlük Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://ktff.
  org/maclar/25531
@@ -24,14 +24,14 @@ STATUS:CONFIRMED
 LOCATION:Akdoğan Özgürlük Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Akdoğan SK İlk Yarı 3–1 Göny
- eli SK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Akdoğan SK İkinci Yarı 3–1 G
+ önyeli SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Akdoğan SK İlk Yarı 
- 3–1 Gönyeli SK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Akdoğan SK İkinci Yar
+ ı 3–1 Gönyeli SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
