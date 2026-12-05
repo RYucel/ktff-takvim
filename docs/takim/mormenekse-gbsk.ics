@@ -294,11 +294,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25528@ktff-takvim
-DTSTAMP:20261205T123058Z
-SEQUENCE:4
+DTSTAMP:20261205T124545Z
+SEQUENCE:5
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Lefke TSK İlk Yarı 0–1 Mormenekşe GBSK
+SUMMARY:⚽ Lefke TSK İlk Yarı 1–1 Mormenekşe GBSK
 DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25528\n📍 Lefke 
  16 Ağustos Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://ktff.org
  /maclar/25528
@@ -308,13 +308,13 @@ STATUS:CONFIRMED
 LOCATION:Lefke 16 Ağustos Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Lefke TSK İlk Yarı 0–1 Mormene
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Lefke TSK İlk Yarı 1–1 Mormene
  kşe GBSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Lefke TSK İlk Yarı 0
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Lefke TSK İlk Yarı 1
  –1 Mormenekşe GBSK
 TRIGGER:-PT15M
 END:VALARM

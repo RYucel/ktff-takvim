@@ -294,11 +294,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25414@ktff-takvim
-DTSTAMP:20261205T123055Z
-SEQUENCE:4
+DTSTAMP:20261205T124542Z
+SEQUENCE:5
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Karşıyaka SK İlk Yarı 0–2 Aslanköy GSD
+SUMMARY:⚽ Karşıyaka SK İlk Yarı 0–3 Aslanköy GSD
 DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25414\n📍 Ka
  rşıyaka Şampiyon Melekler Stadı\n⏰ Saat henüz açıklanmadı.\n🔗
   https://ktff.org/maclar/25414
@@ -308,14 +308,14 @@ STATUS:CONFIRMED
 LOCATION:Karşıyaka Şampiyon Melekler Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Karşıyaka SK İlk Yarı 0–2 As
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Karşıyaka SK İlk Yarı 0–3 As
  lanköy GSD
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Karşıyaka SK İlk Yar
- ı 0–2 Aslanköy GSD
+ ı 0–3 Aslanköy GSD
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
