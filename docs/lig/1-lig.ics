@@ -2177,26 +2177,82 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25528@ktff-takvim
-DTSTAMP:20261120T110107Z
-SEQUENCE:2
-DTSTART:20261205T120000Z
-DTEND:20261205T135000Z
-SUMMARY:⚽ Lefke TSK – Mormenekşe GBSK
+DTSTAMP:20261205T120105Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:⚽ Lefke TSK İlk Yarı 0–0 Mormenekşe GBSK
 DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25528\n📍 Lefke 
- 16 Ağustos Stadı\n🔗 https://ktff.org/maclar/25528
+ 16 Ağustos Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://ktff.org
+ /maclar/25528
 URL:https://ktff.org/maclar/25528
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Lefke 16 Ağustos Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Lefke TSK – Mormenekşe GBSK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Lefke TSK İlk Yarı 0–0 Mormene
+ kşe GBSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Lefke TSK – Mormenek
- şe GBSK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Lefke TSK İlk Yarı 0
+ –0 Mormenekşe GBSK
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ktff-25531@ktff-takvim
+DTSTAMP:20261205T120105Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:⚽ Akdoğan SK İlk Yarı 0–0 Gönyeli SK
+DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25531\n📍 Akdoğ
+ an Özgürlük Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://ktff.
+ org/maclar/25531
+URL:https://ktff.org/maclar/25531
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Akdoğan Özgürlük Stadı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Akdoğan SK İlk Yarı 0–0 Göny
+ eli SK
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Akdoğan SK İlk Yarı 
+ 0–0 Gönyeli SK
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ktff-25532@ktff-takvim
+DTSTAMP:20261205T120105Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:⚽ Düzkaya KOSK İlk Yarı 0–0 Çello Dikmen Gücü SK
+DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25532\n📍 Çatal
+ köy Nihat Bağcıer Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https:/
+ /ktff.org/maclar/25532
+URL:https://ktff.org/maclar/25532
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Çatalköy Nihat Bağcıer Stadı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Düzkaya KOSK İlk Yarı 0–0 Çe
+ llo Dikmen Gücü SK
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Düzkaya KOSK İlk Yar
+ ı 0–0 Çello Dikmen Gücü SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
@@ -2223,57 +2279,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Göçmenköy İYSK – 
  Türk Ocağı Limasol SK
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ktff-25531@ktff-takvim
-DTSTAMP:20261120T110107Z
-SEQUENCE:2
-DTSTART:20261205T120000Z
-DTEND:20261205T135000Z
-SUMMARY:⚽ Akdoğan SK – Gönyeli SK
-DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25531\n📍 Akdoğ
- an Özgürlük Stadı\n🔗 https://ktff.org/maclar/25531
-URL:https://ktff.org/maclar/25531
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Akdoğan Özgürlük Stadı
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Akdoğan SK – Gönyeli SK
-TRIGGER:-PT2H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Akdoğan SK – Gönyel
- i SK
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ktff-25532@ktff-takvim
-DTSTAMP:20261120T110107Z
-SEQUENCE:2
-DTSTART:20261205T120000Z
-DTEND:20261205T135000Z
-SUMMARY:⚽ Düzkaya KOSK – Çello Dikmen Gücü SK
-DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25532\n📍 Çatal
- köy Nihat Bağcıer Stadı\n🔗 https://ktff.org/maclar/25532
-URL:https://ktff.org/maclar/25532
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Çatalköy Nihat Bağcıer Stadı
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Düzkaya KOSK – Çello Dikmen G
- ücü SK
-TRIGGER:-PT2H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Düzkaya KOSK – Çell
- o Dikmen Gücü SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

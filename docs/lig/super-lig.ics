@@ -2179,54 +2179,110 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25411@ktff-takvim
-DTSTAMP:20261120T110104Z
-SEQUENCE:2
-DTSTART:20261205T120000Z
-DTEND:20261205T135000Z
-SUMMARY:⚽ Küçük Kaymaklı TSK – Dumlupınar TSK
+DTSTAMP:20261205T120102Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:⚽ Küçük Kaymaklı TSK İlk Yarı 0–0 Dumlupınar TSK
 DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25411\n📍 K
- üçük Kaymaklı Şht. Hüseyin Ruso Stadı\n🔗 https://ktff.org/maclar
- /25411
+ üçük Kaymaklı Şht. Hüseyin Ruso Stadı\n⏰ Saat henüz açıklanmad
+ ı.\n🔗 https://ktff.org/maclar/25411
 URL:https://ktff.org/maclar/25411
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Küçük Kaymaklı Şht. Hüseyin Ruso Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Küçük Kaymaklı TSK – Dumlup
- ınar TSK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Küçük Kaymaklı TSK İlk Yarı 
+ 0–0 Dumlupınar TSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Küçük Kaymaklı TSK 
- – Dumlupınar TSK
+ İlk Yarı 0–0 Dumlupınar TSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25413@ktff-takvim
-DTSTAMP:20261120T110104Z
-SEQUENCE:2
-DTSTART:20261205T120000Z
-DTEND:20261205T135000Z
-SUMMARY:⚽ Değirmenlik SK – China Bazaar Gençlik Gücü TSK
+DTSTAMP:20261205T120102Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:⚽ Değirmenlik SK İlk Yarı 0–0 China Bazaar Gençlik Gücü T
+ SK
 DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25413\n📍 De
- ğirmenlik Sadık Cemil Stadı\n🔗 https://ktff.org/maclar/25413
+ ğirmenlik Sadık Cemil Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 http
+ s://ktff.org/maclar/25413
 URL:https://ktff.org/maclar/25413
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Değirmenlik Sadık Cemil Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Değirmenlik SK – China Bazaar G
- ençlik Gücü TSK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Değirmenlik SK İlk Yarı 0–0 C
+ hina Bazaar Gençlik Gücü TSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Değirmenlik SK – Chi
- na Bazaar Gençlik Gücü TSK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Değirmenlik SK İlk Ya
+ rı 0–0 China Bazaar Gençlik Gücü TSK
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ktff-25415@ktff-takvim
+DTSTAMP:20261205T120102Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:⚽ Mesarya SK İlk Yarı 0–0 Alsancak Yeşilova SK
+DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25415\n📍 Pa
+ şaköy Hasan Onalt Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://
+ ktff.org/maclar/25415
+URL:https://ktff.org/maclar/25415
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Paşaköy Hasan Onalt Stadı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mesarya SK İlk Yarı 0–0 Alsanc
+ ak Yeşilova SK
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mesarya SK İlk Yarı 0
+ –0 Alsancak Yeşilova SK
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ktff-25416@ktff-takvim
+DTSTAMP:20261205T120102Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:⚽ Esentepe KSKK İlk Yarı 0–0 Cihangir GSK
+DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25416\n📍 Es
+ entepe Erdal Barut Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://k
+ tff.org/maclar/25416
+URL:https://ktff.org/maclar/25416
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Esentepe Erdal Barut Stadı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Esentepe KSKK İlk Yarı 0–0 Cih
+ angir GSK
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Esentepe KSKK İlk Yar
+ ı 0–0 Cihangir GSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
@@ -2252,57 +2308,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Karşıyaka SK – Asla
  nköy GSD
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ktff-25415@ktff-takvim
-DTSTAMP:20261120T110104Z
-SEQUENCE:2
-DTSTART:20261205T120000Z
-DTEND:20261205T135000Z
-SUMMARY:⚽ Mesarya SK – Alsancak Yeşilova SK
-DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25415\n📍 Pa
- şaköy Hasan Onalt Stadı\n🔗 https://ktff.org/maclar/25415
-URL:https://ktff.org/maclar/25415
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Paşaköy Hasan Onalt Stadı
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mesarya SK – Alsancak Yeşilova 
- SK
-TRIGGER:-PT2H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mesarya SK – Alsancak
-  Yeşilova SK
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ktff-25416@ktff-takvim
-DTSTAMP:20261120T110104Z
-SEQUENCE:2
-DTSTART:20261205T120000Z
-DTEND:20261205T135000Z
-SUMMARY:⚽ Esentepe KSKK – Cihangir GSK
-DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25416\n📍 Es
- entepe Erdal Barut Stadı\n🔗 https://ktff.org/maclar/25416
-URL:https://ktff.org/maclar/25416
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Esentepe Erdal Barut Stadı
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Esentepe KSKK – Cihangir GSK
-TRIGGER:-PT2H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Esentepe KSKK – Cihan
- gir GSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
