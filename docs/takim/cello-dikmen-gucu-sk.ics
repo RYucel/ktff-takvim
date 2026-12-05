@@ -296,28 +296,27 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25532@ktff-takvim
-DTSTAMP:20261205T134546Z
-SEQUENCE:8
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Düzkaya KOSK İkinci Yarı 5–0 Çello Dikmen Gücü SK
+DTSTAMP:20261205T140102Z
+SEQUENCE:9
+DTSTART:20261205T120000Z
+DTEND:20261205T135000Z
+SUMMARY:⚽ Düzkaya KOSK 5–0 Çello Dikmen Gücü SK
 DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25532\n📍 Çatal
- köy Nihat Bağcıer Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https:/
- /ktff.org/maclar/25532
+ köy Nihat Bağcıer Stadı\n🔗 https://ktff.org/maclar/25532
 URL:https://ktff.org/maclar/25532
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Çatalköy Nihat Bağcıer Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Düzkaya KOSK İkinci Yarı 5–0 
- Çello Dikmen Gücü SK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Düzkaya KOSK 5–0 Çello Dikmen 
+ Gücü SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Düzkaya KOSK İkinci Y
- arı 5–0 Çello Dikmen Gücü SK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Düzkaya KOSK 5–0 Çe
+ llo Dikmen Gücü SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

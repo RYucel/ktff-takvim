@@ -296,29 +296,27 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25535@ktff-takvim
-DTSTAMP:20261205T131546Z
-SEQUENCE:6
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Karaoğlanoğlu SK İkinci Yarı 1–1 DND L. Gençler Birliği
-  SK
+DTSTAMP:20261205T140102Z
+SEQUENCE:7
+DTSTART:20261205T120000Z
+DTEND:20261205T135000Z
+SUMMARY:⚽ Karaoğlanoğlu SK 1–1 DND L. Gençler Birliği SK
 DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25535\n📍 Karao
- ğlanoğlu Orhan Dural Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https
- ://ktff.org/maclar/25535
+ ğlanoğlu Orhan Dural Stadı\n🔗 https://ktff.org/maclar/25535
 URL:https://ktff.org/maclar/25535
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Karaoğlanoğlu Orhan Dural Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Karaoğlanoğlu SK İkinci Yarı 1
- –1 DND L. Gençler Birliği SK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Karaoğlanoğlu SK 1–1 DND L. Ge
+ nçler Birliği SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Karaoğlanoğlu SK İki
- nci Yarı 1–1 DND L. Gençler Birliği SK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Karaoğlanoğlu SK 1–
+ 1 DND L. Gençler Birliği SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

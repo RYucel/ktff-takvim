@@ -292,28 +292,26 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25531@ktff-takvim
-DTSTAMP:20261205T130104Z
-SEQUENCE:6
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Akdoğan SK İkinci Yarı 3–1 Gönyeli SK
+DTSTAMP:20261205T140102Z
+SEQUENCE:7
+DTSTART:20261205T120000Z
+DTEND:20261205T135000Z
+SUMMARY:⚽ Akdoğan SK 4–1 Gönyeli SK
 DESCRIPTION:🏆 AKSA 1. Lig · 13. Hafta\n🔢 Maç No: 25531\n📍 Akdoğ
- an Özgürlük Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://ktff.
- org/maclar/25531
+ an Özgürlük Stadı\n🔗 https://ktff.org/maclar/25531
 URL:https://ktff.org/maclar/25531
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Akdoğan Özgürlük Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Akdoğan SK İkinci Yarı 3–1 G
- önyeli SK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Akdoğan SK 4–1 Gönyeli SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Akdoğan SK İkinci Yar
- ı 3–1 Gönyeli SK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Akdoğan SK 4–1 Göny
+ eli SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

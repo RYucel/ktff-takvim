@@ -2206,110 +2206,103 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25413@ktff-takvim
-DTSTAMP:20261205T134543Z
-SEQUENCE:7
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Değirmenlik SK İkinci Yarı 2–3 China Bazaar Gençlik Güc
- ü TSK
+DTSTAMP:20261205T140059Z
+SEQUENCE:8
+DTSTART:20261205T120000Z
+DTEND:20261205T135000Z
+SUMMARY:⚽ Değirmenlik SK 2–4 China Bazaar Gençlik Gücü TSK
 DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25413\n📍 De
- ğirmenlik Sadık Cemil Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 http
- s://ktff.org/maclar/25413
+ ğirmenlik Sadık Cemil Stadı\n🔗 https://ktff.org/maclar/25413
 URL:https://ktff.org/maclar/25413
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Değirmenlik Sadık Cemil Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Değirmenlik SK İkinci Yarı 2–
- 3 China Bazaar Gençlik Gücü TSK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Değirmenlik SK 2–4 China Bazaar
+  Gençlik Gücü TSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Değirmenlik SK İkinci
-  Yarı 2–3 China Bazaar Gençlik Gücü TSK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Değirmenlik SK 2–4 C
+ hina Bazaar Gençlik Gücü TSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25414@ktff-takvim
-DTSTAMP:20261205T134543Z
-SEQUENCE:8
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Karşıyaka SK İkinci Yarı 2–4 Aslanköy GSD
+DTSTAMP:20261205T140059Z
+SEQUENCE:9
+DTSTART:20261205T120000Z
+DTEND:20261205T135000Z
+SUMMARY:⚽ Karşıyaka SK 3–4 Aslanköy GSD
 DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25414\n📍 Ka
- rşıyaka Şampiyon Melekler Stadı\n⏰ Saat henüz açıklanmadı.\n🔗
-  https://ktff.org/maclar/25414
+ rşıyaka Şampiyon Melekler Stadı\n🔗 https://ktff.org/maclar/25414
 URL:https://ktff.org/maclar/25414
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Karşıyaka Şampiyon Melekler Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Karşıyaka SK İkinci Yarı 2–4
-  Aslanköy GSD
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Karşıyaka SK 3–4 Aslanköy GSD
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Karşıyaka SK İkinci 
- Yarı 2–4 Aslanköy GSD
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Karşıyaka SK 3–4 As
+ lanköy GSD
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25415@ktff-takvim
-DTSTAMP:20261205T134543Z
-SEQUENCE:9
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Mesarya SK İkinci Yarı 2–6 Alsancak Yeşilova SK
+DTSTAMP:20261205T140059Z
+SEQUENCE:10
+DTSTART:20261205T120000Z
+DTEND:20261205T135000Z
+SUMMARY:⚽ Mesarya SK 2–6 Alsancak Yeşilova SK
 DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25415\n📍 Pa
- şaköy Hasan Onalt Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://
- ktff.org/maclar/25415
+ şaköy Hasan Onalt Stadı\n🔗 https://ktff.org/maclar/25415
 URL:https://ktff.org/maclar/25415
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Paşaköy Hasan Onalt Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mesarya SK İkinci Yarı 2–6 Als
- ancak Yeşilova SK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mesarya SK 2–6 Alsancak Yeşilov
+ a SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mesarya SK İkinci Yar
- ı 2–6 Alsancak Yeşilova SK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mesarya SK 2–6 Alsanc
+ ak Yeşilova SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25416@ktff-takvim
-DTSTAMP:20261205T134543Z
-SEQUENCE:6
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Esentepe KSKK İkinci Yarı 0–1 Cihangir GSK
+DTSTAMP:20261205T140059Z
+SEQUENCE:7
+DTSTART:20261205T120000Z
+DTEND:20261205T135000Z
+SUMMARY:⚽ Esentepe KSKK 0–2 Cihangir GSK
 DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25416\n📍 Es
- entepe Erdal Barut Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://k
- tff.org/maclar/25416
+ entepe Erdal Barut Stadı\n🔗 https://ktff.org/maclar/25416
 URL:https://ktff.org/maclar/25416
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Esentepe Erdal Barut Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Esentepe KSKK İkinci Yarı 0–1 
- Cihangir GSK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Esentepe KSKK 0–2 Cihangir GSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Esentepe KSKK İkinci Y
- arı 0–1 Cihangir GSK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Esentepe KSKK 0–2 Cih
+ angir GSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
