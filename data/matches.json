@@ -1519,13 +1519,13 @@
   "away": "Dumlupınar TSK",
   "date": "2026-12-05",
   "time": null,
-  "home_score": 2,
+  "home_score": 4,
   "away_score": 0,
   "status": null,
   "venue": "Küçük Kaymaklı Şht. Hüseyin Ruso Stadı",
-  "rev": 6,
+  "rev": 7,
   "extra": {
-   "stamp": "20261205T131543Z",
+   "stamp": "20261205T133053Z",
    "venue_tries": 1
   }
  },
@@ -1591,13 +1591,13 @@
   "away": "Alsancak Yeşilova SK",
   "date": "2026-12-05",
   "time": null,
-  "home_score": 1,
-  "away_score": 3,
+  "home_score": 2,
+  "away_score": 5,
   "status": null,
   "venue": "Paşaköy Hasan Onalt Stadı",
-  "rev": 7,
+  "rev": 8,
   "extra": {
-   "stamp": "20261205T131543Z",
+   "stamp": "20261205T133053Z",
    "venue_tries": 1
   }
  },
@@ -3481,13 +3481,13 @@
   "away": "Lapta Türk Birliği SK",
   "date": "2026-12-05",
   "time": null,
-  "home_score": 1,
+  "home_score": 2,
   "away_score": 1,
   "status": null,
   "venue": "Yılmazköy Mustafa Üçöz Stadı",
-  "rev": 5,
+  "rev": 6,
   "extra": {
-   "stamp": "20261205T131546Z",
+   "stamp": "20261205T133056Z",
    "venue_tries": 1
   }
  },
