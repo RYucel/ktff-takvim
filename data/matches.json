@@ -1555,13 +1555,13 @@
   "away": "China Bazaar Gençlik Gücü TSK",
   "date": "2026-12-05",
   "time": null,
-  "home_score": 1,
-  "away_score": 2,
+  "home_score": 2,
+  "away_score": 3,
   "status": null,
   "venue": "Değirmenlik Sadık Cemil Stadı",
-  "rev": 6,
+  "rev": 7,
   "extra": {
-   "stamp": "20261205T131543Z",
+   "stamp": "20261205T134543Z",
    "venue_tries": 1
   }
  },
@@ -1573,13 +1573,13 @@
   "away": "Aslanköy GSD",
   "date": "2026-12-05",
   "time": null,
-  "home_score": 1,
-  "away_score": 3,
+  "home_score": 2,
+  "away_score": 4,
   "status": null,
   "venue": "Karşıyaka Şampiyon Melekler Stadı",
-  "rev": 7,
+  "rev": 8,
   "extra": {
-   "stamp": "20261205T131543Z",
+   "stamp": "20261205T134543Z",
    "venue_tries": 1
   }
  },
@@ -1592,12 +1592,12 @@
   "date": "2026-12-05",
   "time": null,
   "home_score": 2,
-  "away_score": 5,
+  "away_score": 6,
   "status": null,
   "venue": "Paşaköy Hasan Onalt Stadı",
-  "rev": 8,
+  "rev": 9,
   "extra": {
-   "stamp": "20261205T133053Z",
+   "stamp": "20261205T134543Z",
    "venue_tries": 1
   }
  },
@@ -1610,12 +1610,12 @@
   "date": "2026-12-05",
   "time": null,
   "home_score": 0,
-  "away_score": 0,
+  "away_score": 1,
   "status": null,
   "venue": "Esentepe Erdal Barut Stadı",
-  "rev": 5,
+  "rev": 6,
   "extra": {
-   "stamp": "20261205T131543Z",
+   "stamp": "20261205T134543Z",
    "venue_tries": 1
   }
  },
@@ -3410,12 +3410,12 @@
   "date": "2026-12-05",
   "time": null,
   "home_score": 1,
-  "away_score": 1,
+  "away_score": 2,
   "status": null,
   "venue": "Lefke 16 Ağustos Stadı",
-  "rev": 7,
+  "rev": 8,
   "extra": {
-   "stamp": "20261205T131546Z",
+   "stamp": "20261205T134546Z",
    "venue_tries": 1
   }
  },
@@ -3463,13 +3463,13 @@
   "away": "Çello Dikmen Gücü SK",
   "date": "2026-12-05",
   "time": null,
-  "home_score": 3,
+  "home_score": 5,
   "away_score": 0,
   "status": null,
   "venue": "Çatalköy Nihat Bağcıer Stadı",
-  "rev": 7,
+  "rev": 8,
   "extra": {
-   "stamp": "20261205T131546Z",
+   "stamp": "20261205T134546Z",
    "venue_tries": 1
   }
  },
@@ -3482,12 +3482,12 @@
   "date": "2026-12-05",
   "time": null,
   "home_score": 2,
-  "away_score": 1,
+  "away_score": 2,
   "status": null,
   "venue": "Yılmazköy Mustafa Üçöz Stadı",
-  "rev": 6,
+  "rev": 7,
   "extra": {
-   "stamp": "20261205T133056Z",
+   "stamp": "20261205T134546Z",
    "venue_tries": 1
   }
  },

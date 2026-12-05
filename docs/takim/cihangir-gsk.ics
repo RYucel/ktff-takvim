@@ -292,11 +292,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25416@ktff-takvim
-DTSTAMP:20261205T131543Z
-SEQUENCE:5
+DTSTAMP:20261205T134543Z
+SEQUENCE:6
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:⚽ Esentepe KSKK İkinci Yarı 0–0 Cihangir GSK
+SUMMARY:⚽ Esentepe KSKK İkinci Yarı 0–1 Cihangir GSK
 DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25416\n📍 Es
  entepe Erdal Barut Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://k
  tff.org/maclar/25416
@@ -306,14 +306,14 @@ STATUS:CONFIRMED
 LOCATION:Esentepe Erdal Barut Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Esentepe KSKK İkinci Yarı 0–0 
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Esentepe KSKK İkinci Yarı 0–1 
  Cihangir GSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Esentepe KSKK İkinci Y
- arı 0–0 Cihangir GSK
+ arı 0–1 Cihangir GSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
