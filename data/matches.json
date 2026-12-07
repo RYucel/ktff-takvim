@@ -1623,17 +1623,17 @@
   "match_no": 25417,
   "league": "super-lig",
   "week": 13,
-  "home": "Mağusa Türk Gücü",
+  "home": "Mağusa Türk Gücü İlk Yarı",
   "away": "Doğan Türk Birliği",
   "date": "2026-12-07",
-  "time": "19:00",
-  "home_score": null,
-  "away_score": null,
+  "time": null,
+  "home_score": 0,
+  "away_score": 0,
   "status": null,
   "venue": "Gazimağusa Dr. Fazıl Küçük Stadı",
-  "rev": 2,
+  "rev": 3,
   "extra": {
-   "stamp": "20261120T110104Z",
+   "stamp": "20261207T170119Z",
    "venue_tries": 1
   }
  },

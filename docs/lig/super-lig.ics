@@ -2307,6 +2307,33 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ktff-25417@ktff-takvim
+DTSTAMP:20261207T170119Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:⚽ Mağusa Türk Gücü İlk Yarı 0–0 Doğan Türk Birliği
+DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25417\n📍 Ga
+ zimağusa Dr. Fazıl Küçük Stadı\n⏰ Saat henüz açıklanmadı.\n
+ 🔗 https://ktff.org/maclar/25417
+URL:https://ktff.org/maclar/25417
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Gazimağusa Dr. Fazıl Küçük Stadı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mağusa Türk Gücü İlk Yarı 0
+ –0 Doğan Türk Birliği
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mağusa Türk Gücü İ
+ lk Yarı 0–0 Doğan Türk Birliği
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ktff-25412@ktff-takvim
 DTSTAMP:20261120T110104Z
 SEQUENCE:2
@@ -2328,32 +2355,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Baf Ülkü Yurdu – Ye
  nicami AK
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ktff-25417@ktff-takvim
-DTSTAMP:20261120T110104Z
-SEQUENCE:2
-DTSTART:20261207T170000Z
-DTEND:20261207T185000Z
-SUMMARY:⚽ Mağusa Türk Gücü – Doğan Türk Birliği
-DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25417\n📍 Ga
- zimağusa Dr. Fazıl Küçük Stadı\n🔗 https://ktff.org/maclar/25417
-URL:https://ktff.org/maclar/25417
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Gazimağusa Dr. Fazıl Küçük Stadı
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mağusa Türk Gücü – Doğan T
- ürk Birliği
-TRIGGER:-PT2H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mağusa Türk Gücü 
- – Doğan Türk Birliği
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
