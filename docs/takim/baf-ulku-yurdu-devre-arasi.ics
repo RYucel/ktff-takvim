@@ -3,18 +3,18 @@ VERSION:2.0
 PRODID:-//ktff-takvim//TR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Baf Ülkü Yurdu İlk Yarı Fikstürü
-X-WR-CALDESC:Baf Ülkü Yurdu İlk Yarı maçları. Kaynak: ktff.org
+X-WR-CALNAME:Baf Ülkü Yurdu Devre Arası Fikstürü
+X-WR-CALDESC:Baf Ülkü Yurdu Devre Arası maçları. Kaynak: ktff.org
 X-WR-TIMEZONE:Europe/Nicosia
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:ktff-25412@ktff-takvim
-DTSTAMP:20261207T171550Z
-SEQUENCE:3
+DTSTAMP:20261207T180101Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:⚽ Baf Ülkü Yurdu İlk Yarı 0–0 Yenicami AK
+SUMMARY:⚽ Baf Ülkü Yurdu Devre Arası 0–0 Yenicami AK
 DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25412\n📍 G
  üzelyurt Üner Berkalp Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 http
  s://ktff.org/maclar/25412
@@ -24,14 +24,14 @@ STATUS:CONFIRMED
 LOCATION:Güzelyurt Üner Berkalp Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Baf Ülkü Yurdu İlk Yarı 0–0 
- Yenicami AK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Baf Ülkü Yurdu Devre Arası 0–
+ 0 Yenicami AK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Baf Ülkü Yurdu İlk Y
- arı 0–0 Yenicami AK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Baf Ülkü Yurdu Devre 
+ Arası 0–0 Yenicami AK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
