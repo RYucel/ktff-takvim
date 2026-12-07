@@ -10,11 +10,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:ktff-25417@ktff-takvim
-DTSTAMP:20261207T181554Z
-SEQUENCE:6
+DTSTAMP:20261207T183056Z
+SEQUENCE:7
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:⚽ Mağusa Türk Gücü İkinci Yarı 1–0 Doğan Türk Birliği
+SUMMARY:⚽ Mağusa Türk Gücü İkinci Yarı 2–0 Doğan Türk Birliği
 DESCRIPTION:🏆 AKSA Süper Lig · 13. Hafta\n🔢 Maç No: 25417\n📍 Ga
  zimağusa Dr. Fazıl Küçük Stadı\n⏰ Saat henüz açıklanmadı.\n
  🔗 https://ktff.org/maclar/25417
@@ -25,13 +25,13 @@ LOCATION:Gazimağusa Dr. Fazıl Küçük Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mağusa Türk Gücü İkinci Yarı
-  1–0 Doğan Türk Birliği
+  2–0 Doğan Türk Birliği
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mağusa Türk Gücü İ
- kinci Yarı 1–0 Doğan Türk Birliği
+ kinci Yarı 2–0 Doğan Türk Birliği
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
