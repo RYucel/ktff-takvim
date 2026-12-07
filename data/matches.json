@@ -1533,7 +1533,7 @@
   "match_no": 25412,
   "league": "super-lig",
   "week": 13,
-  "home": "Baf Ülkü Yurdu Devre Arası",
+  "home": "Baf Ülkü Yurdu İkinci Yarı",
   "away": "Yenicami AK",
   "date": "2026-12-07",
   "time": null,
@@ -1541,9 +1541,9 @@
   "away_score": 0,
   "status": null,
   "venue": "Güzelyurt Üner Berkalp Stadı",
-  "rev": 4,
+  "rev": 5,
   "extra": {
-   "stamp": "20261207T180101Z",
+   "stamp": "20261207T181554Z",
    "venue_tries": 1
   }
  },
@@ -1623,7 +1623,7 @@
   "match_no": 25417,
   "league": "super-lig",
   "week": 13,
-  "home": "Mağusa Türk Gücü Devre Arası",
+  "home": "Mağusa Türk Gücü İkinci Yarı",
   "away": "Doğan Türk Birliği",
   "date": "2026-12-07",
   "time": null,
@@ -1631,9 +1631,9 @@
   "away_score": 0,
   "status": null,
   "venue": "Gazimağusa Dr. Fazıl Küçük Stadı",
-  "rev": 5,
+  "rev": 6,
   "extra": {
-   "stamp": "20261207T180101Z",
+   "stamp": "20261207T181554Z",
    "venue_tries": 1
   }
  },
