@@ -2612,6 +2612,32 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ktff-25548@ktff-takvim
+DTSTAMP:20261209T094546Z
+SEQUENCE:3
+DTSTART:20261219T120000Z
+DTEND:20261219T135000Z
+SUMMARY:⚽ M. Hacıali Yılmazköy SK – Gönyeli SK
+DESCRIPTION:🏆 AKSA 1. Lig · 15. Hafta\n🔢 Maç No: 25548\n📍 Yılma
+ zköy Mustafa Üçöz Stadı\n🔗 https://ktff.org/maclar/25548
+URL:https://ktff.org/maclar/25548
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Yılmazköy Mustafa Üçöz Stadı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ M. Hacıali Yılmazköy SK – Gö
+ nyeli SK
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ M. Hacıali Yılmazköy
+  SK – Gönyeli SK
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ktff-25550@ktff-takvim
 DTSTAMP:20261208T070108Z
 SEQUENCE:2
@@ -2660,32 +2686,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Maraş GSK – DND L. G
  ençler Birliği SK
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ktff-25548@ktff-takvim
-DTSTAMP:20261208T070108Z
-SEQUENCE:2
-DTSTART:20261220T120000Z
-DTEND:20261220T135000Z
-SUMMARY:⚽ M. Hacıali Yılmazköy SK – Gönyeli SK
-DESCRIPTION:🏆 AKSA 1. Lig · 15. Hafta\n🔢 Maç No: 25548\n📍 Yılma
- zköy Mustafa Üçöz Stadı\n🔗 https://ktff.org/maclar/25548
-URL:https://ktff.org/maclar/25548
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Yılmazköy Mustafa Üçöz Stadı
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ M. Hacıali Yılmazköy SK – Gö
- nyeli SK
-TRIGGER:-PT2H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ M. Hacıali Yılmazköy
-  SK – Gönyeli SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
