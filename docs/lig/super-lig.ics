@@ -2359,11 +2359,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25420@ktff-takvim
-DTSTAMP:20261211T161545Z
-SEQUENCE:4
+DTSTAMP:20261211T163112Z
+SEQUENCE:5
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:⚽ China Bazaar Gençlik Gücü TSK İlk Yarı 1–0 Karşıyaka S
+SUMMARY:⚽ China Bazaar Gençlik Gücü TSK İlk Yarı 2–0 Karşıyaka S
  K
 DESCRIPTION:🏆 AKSA Süper Lig · 14. Hafta\n🔢 Maç No: 25420\n📍 Le
  fkoşa Atatürk Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://ktff
@@ -2375,13 +2375,13 @@ LOCATION:Lefkoşa Atatürk Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⚽ Maç Hatırlatması: ⚽ China Bazaar Gençlik Gücü TSK 
- İlk Yarı 1–0 Karşıyaka SK
+ İlk Yarı 2–0 Karşıyaka SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ China Bazaar Gençlik G
- ücü TSK İlk Yarı 1–0 Karşıyaka SK
+ ücü TSK İlk Yarı 2–0 Karşıyaka SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
