@@ -2357,27 +2357,28 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25536@ktff-takvim
-DTSTAMP:20261203T110118Z
-SEQUENCE:4
-DTSTART:20261211T160000Z
-DTEND:20261211T175000Z
-SUMMARY:⚽ Türk Ocağı Limasol SK – Lefke TSK
+DTSTAMP:20261211T160109Z
+SEQUENCE:5
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:⚽ Türk Ocağı Limasol SK İlk Yarı 0–0 Lefke TSK
 DESCRIPTION:🏆 AKSA 1. Lig · 14. Hafta\n🔢 Maç No: 25536\n📍 Girne 
- 20 Temmuz Mete Adanır Stadı\n🔗 https://ktff.org/maclar/25536
+ 20 Temmuz Mete Adanır Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https
+ ://ktff.org/maclar/25536
 URL:https://ktff.org/maclar/25536
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Girne 20 Temmuz Mete Adanır Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Türk Ocağı Limasol SK – Lefke
-  TSK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Türk Ocağı Limasol SK İlk Yar
+ ı 0–0 Lefke TSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Türk Ocağı Limasol S
- K – Lefke TSK
+ K İlk Yarı 0–0 Lefke TSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
