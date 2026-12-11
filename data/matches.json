@@ -1677,7 +1677,7 @@
   "match_no": 25420,
   "league": "super-lig",
   "week": 14,
-  "home": "China Bazaar Gençlik Gücü TSK İlk Yarı",
+  "home": "China Bazaar Gençlik Gücü TSK Devre Arası",
   "away": "Karşıyaka SK",
   "date": "2026-12-11",
   "time": null,
@@ -1685,9 +1685,9 @@
   "away_score": 0,
   "status": null,
   "venue": "Lefkoşa Atatürk Stadı",
-  "rev": 6,
+  "rev": 7,
   "extra": {
-   "stamp": "20261211T164546Z",
+   "stamp": "20261211T170115Z",
    "venue_tries": 1
   }
  },
@@ -3531,7 +3531,7 @@
   "match_no": 25536,
   "league": "1-lig",
   "week": 14,
-  "home": "Türk Ocağı Limasol SK İlk Yarı",
+  "home": "Türk Ocağı Limasol SK İkinci Yarı",
   "away": "Lefke TSK",
   "date": "2026-12-11",
   "time": null,
@@ -3539,9 +3539,9 @@
   "away_score": 0,
   "status": null,
   "venue": "Girne 20 Temmuz Mete Adanır Stadı",
-  "rev": 7,
+  "rev": 8,
   "extra": {
-   "stamp": "20261211T164549Z",
+   "stamp": "20261211T170118Z",
    "venue_tries": 1
   }
  },
