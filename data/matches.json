@@ -1681,13 +1681,13 @@
   "away": "Karşıyaka SK",
   "date": "2026-12-11",
   "time": null,
-  "home_score": 3,
+  "home_score": 4,
   "away_score": 1,
   "status": null,
   "venue": "Lefkoşa Atatürk Stadı",
-  "rev": 8,
+  "rev": 9,
   "extra": {
-   "stamp": "20261211T171544Z",
+   "stamp": "20261211T174543Z",
    "venue_tries": 1
   }
  },
