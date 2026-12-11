@@ -2357,11 +2357,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25536@ktff-takvim
-DTSTAMP:20261211T170118Z
-SEQUENCE:8
+DTSTAMP:20261211T173100Z
+SEQUENCE:9
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:⚽ Türk Ocağı Limasol SK İkinci Yarı 2–0 Lefke TSK
+SUMMARY:⚽ Türk Ocağı Limasol SK İkinci Yarı 3–1 Lefke TSK
 DESCRIPTION:🏆 AKSA 1. Lig · 14. Hafta\n🔢 Maç No: 25536\n📍 Girne 
  20 Temmuz Mete Adanır Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https
  ://ktff.org/maclar/25536
@@ -2372,13 +2372,13 @@ LOCATION:Girne 20 Temmuz Mete Adanır Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Türk Ocağı Limasol SK İkinci Y
- arı 2–0 Lefke TSK
+ arı 3–1 Lefke TSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Türk Ocağı Limasol S
- K İkinci Yarı 2–0 Lefke TSK
+ K İkinci Yarı 3–1 Lefke TSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

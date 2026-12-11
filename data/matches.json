@@ -3535,13 +3535,13 @@
   "away": "Lefke TSK",
   "date": "2026-12-11",
   "time": null,
-  "home_score": 2,
-  "away_score": 0,
+  "home_score": 3,
+  "away_score": 1,
   "status": null,
   "venue": "Girne 20 Temmuz Mete Adanır Stadı",
-  "rev": 8,
+  "rev": 9,
   "extra": {
-   "stamp": "20261211T170118Z",
+   "stamp": "20261211T173100Z",
    "venue_tries": 1
   }
  },
