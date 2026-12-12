@@ -1731,17 +1731,17 @@
   "match_no": 25423,
   "league": "super-lig",
   "week": 14,
-  "home": "Cihangir GSK İkinci Yarı",
+  "home": "Cihangir GSK",
   "away": "Mağusa Türk Gücü",
   "date": "2026-12-12",
-  "time": null,
+  "time": "14:00",
   "home_score": 2,
   "away_score": 1,
   "status": null,
   "venue": "Cihangir Stadı",
-  "rev": 8,
+  "rev": 9,
   "extra": {
-   "stamp": "20261212T140101Z",
+   "stamp": "20261212T141544Z",
    "venue_tries": 1
   }
  },
