@@ -1699,13 +1699,13 @@
   "away": "Mesarya SK",
   "date": "2026-12-12",
   "time": null,
-  "home_score": 2,
+  "home_score": 3,
   "away_score": 0,
   "status": null,
   "venue": "Gaziköy Şenol Stadı",
-  "rev": 5,
+  "rev": 6,
   "extra": {
-   "stamp": "20261212T130102Z",
+   "stamp": "20261212T131542Z",
    "venue_tries": 1
   }
  },
@@ -1713,17 +1713,17 @@
   "match_no": 25422,
   "league": "super-lig",
   "week": 14,
-  "home": "Alsancak Yeşilova SK Devre Arası",
+  "home": "Alsancak Yeşilova SK İkinci Yarı",
   "away": "Esentepe KSKK",
   "date": "2026-12-12",
   "time": null,
   "home_score": 0,
-  "away_score": 2,
+  "away_score": 3,
   "status": null,
   "venue": "Alsancak Mustafa Hidayet Çağlar Stadı",
-  "rev": 6,
+  "rev": 7,
   "extra": {
-   "stamp": "20261212T130102Z",
+   "stamp": "20261212T131542Z",
    "venue_tries": 1
   }
  },
@@ -1731,7 +1731,7 @@
   "match_no": 25423,
   "league": "super-lig",
   "week": 14,
-  "home": "Cihangir GSK Devre Arası",
+  "home": "Cihangir GSK İkinci Yarı",
   "away": "Mağusa Türk Gücü",
   "date": "2026-12-12",
   "time": null,
@@ -1739,9 +1739,9 @@
   "away_score": 0,
   "status": null,
   "venue": "Cihangir Stadı",
-  "rev": 5,
+  "rev": 6,
   "extra": {
-   "stamp": "20261212T130102Z",
+   "stamp": "20261212T131542Z",
    "venue_tries": 1
   }
  },
@@ -1749,17 +1749,17 @@
   "match_no": 25424,
   "league": "super-lig",
   "week": 14,
-  "home": "Doğan Türk Birliği Devre Arası",
+  "home": "Doğan Türk Birliği İkinci Yarı",
   "away": "Çetinkaya TSK",
   "date": "2026-12-12",
   "time": null,
-  "home_score": 1,
+  "home_score": 2,
   "away_score": 1,
   "status": null,
   "venue": "Girne 20 Temmuz Mete Adanır Stadı",
-  "rev": 7,
+  "rev": 8,
   "extra": {
-   "stamp": "20261212T130102Z",
+   "stamp": "20261212T131542Z",
    "venue_tries": 1
   }
  },
@@ -3571,13 +3571,13 @@
   "away": "Geçitkale GSK",
   "date": "2026-12-12",
   "time": null,
-  "home_score": 5,
+  "home_score": 7,
   "away_score": 1,
   "status": null,
   "venue": "Mormenekşe Cemal Balses Stadı",
-  "rev": 7,
+  "rev": 8,
   "extra": {
-   "stamp": "20261212T130105Z",
+   "stamp": "20261212T131545Z",
    "venue_tries": 1
   }
  },
@@ -3585,17 +3585,17 @@
   "match_no": 25540,
   "league": "1-lig",
   "week": 14,
-  "home": "Gönyeli SK Devre Arası",
+  "home": "Gönyeli SK İkinci Yarı",
   "away": "Düzkaya KOSK",
   "date": "2026-12-12",
   "time": null,
-  "home_score": 1,
+  "home_score": 3,
   "away_score": 0,
   "status": null,
   "venue": "Gönyeli Stadı",
-  "rev": 5,
+  "rev": 6,
   "extra": {
-   "stamp": "20261212T130105Z",
+   "stamp": "20261212T131545Z",
    "venue_tries": 1
   }
  },
@@ -3603,7 +3603,7 @@
   "match_no": 25541,
   "league": "1-lig",
   "week": 14,
-  "home": "Çello Dikmen Gücü SK Devre Arası",
+  "home": "Çello Dikmen Gücü SK İkinci Yarı",
   "away": "M. Hacıali Yılmazköy SK",
   "date": "2026-12-12",
   "time": null,
@@ -3611,9 +3611,9 @@
   "away_score": 1,
   "status": null,
   "venue": "Dikmen Dr. Fazıl Küçük Stadı",
-  "rev": 4,
+  "rev": 5,
   "extra": {
-   "stamp": "20261212T130105Z",
+   "stamp": "20261212T131545Z",
    "venue_tries": 1
   }
  },

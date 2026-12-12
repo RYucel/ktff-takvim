@@ -344,11 +344,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25540@ktff-takvim
-DTSTAMP:20261212T130105Z
-SEQUENCE:5
+DTSTAMP:20261212T131545Z
+SEQUENCE:6
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:⚽ Gönyeli SK Devre Arası 1–0 Düzkaya KOSK
+SUMMARY:⚽ Gönyeli SK İkinci Yarı 3–0 Düzkaya KOSK
 DESCRIPTION:🏆 AKSA 1. Lig · 14. Hafta\n🔢 Maç No: 25540\n📍 Gönye
  li Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://ktff.org/maclar/2
  5540
@@ -358,14 +358,14 @@ STATUS:CONFIRMED
 LOCATION:Gönyeli Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Gönyeli SK Devre Arası 1–0 Dü
- zkaya KOSK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Gönyeli SK İkinci Yarı 3–0 D
+ üzkaya KOSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Gönyeli SK Devre Aras
- ı 1–0 Düzkaya KOSK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Gönyeli SK İkinci Yar
+ ı 3–0 Düzkaya KOSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
