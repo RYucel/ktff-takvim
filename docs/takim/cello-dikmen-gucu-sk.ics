@@ -321,32 +321,6 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ktff-25541@ktff-takvim
-DTSTAMP:20261121T095447Z
-SEQUENCE:2
-DTSTART:20261212T120000Z
-DTEND:20261212T135000Z
-SUMMARY:⚽ Çello Dikmen Gücü SK – M. Hacıali Yılmazköy SK
-DESCRIPTION:🏆 AKSA 1. Lig · 14. Hafta\n🔢 Maç No: 25541\n📍 Dikmen
-  Dr. Fazıl Küçük Stadı\n🔗 https://ktff.org/maclar/25541
-URL:https://ktff.org/maclar/25541
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Dikmen Dr. Fazıl Küçük Stadı
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Çello Dikmen Gücü SK – M. Hac
- ıali Yılmazköy SK
-TRIGGER:-PT2H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Çello Dikmen Gücü SK
-  – M. Hacıali Yılmazköy SK
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ktff-25549@ktff-takvim
 DTSTAMP:20261208T070108Z
 SEQUENCE:2

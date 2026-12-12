@@ -344,26 +344,28 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25540@ktff-takvim
-DTSTAMP:20261121T095447Z
-SEQUENCE:2
-DTSTART:20261212T120000Z
-DTEND:20261212T135000Z
-SUMMARY:⚽ Gönyeli SK – Düzkaya KOSK
+DTSTAMP:20261212T121546Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:⚽ Gönyeli SK İlk Yarı 0–0 Düzkaya KOSK
 DESCRIPTION:🏆 AKSA 1. Lig · 14. Hafta\n🔢 Maç No: 25540\n📍 Gönye
- li Stadı\n🔗 https://ktff.org/maclar/25540
+ li Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://ktff.org/maclar/2
+ 5540
 URL:https://ktff.org/maclar/25540
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Gönyeli Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Gönyeli SK – Düzkaya KOSK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Gönyeli SK İlk Yarı 0–0 Düzk
+ aya KOSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Gönyeli SK – Düzkay
- a KOSK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Gönyeli SK İlk Yarı 
+ 0–0 Düzkaya KOSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
