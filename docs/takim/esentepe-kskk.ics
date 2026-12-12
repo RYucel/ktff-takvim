@@ -318,11 +318,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25422@ktff-takvim
-DTSTAMP:20261212T133102Z
-SEQUENCE:8
+DTSTAMP:20261212T134547Z
+SEQUENCE:9
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:⚽ Alsancak Yeşilova SK İkinci Yarı 0–4 Esentepe KSKK
+SUMMARY:⚽ Alsancak Yeşilova SK İkinci Yarı 1–5 Esentepe KSKK
 DESCRIPTION:🏆 AKSA Süper Lig · 14. Hafta\n🔢 Maç No: 25422\n📍 Al
  sancak Mustafa Hidayet Çağlar Stadı\n⏰ Saat henüz açıklanmadı.\n
  🔗 https://ktff.org/maclar/25422
@@ -333,13 +333,13 @@ LOCATION:Alsancak Mustafa Hidayet Çağlar Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Alsancak Yeşilova SK İkinci Yar
- ı 0–4 Esentepe KSKK
+ ı 1–5 Esentepe KSKK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Alsancak Yeşilova SK 
- İkinci Yarı 0–4 Esentepe KSKK
+ İkinci Yarı 1–5 Esentepe KSKK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

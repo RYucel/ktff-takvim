@@ -319,11 +319,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25424@ktff-takvim
-DTSTAMP:20261212T131542Z
-SEQUENCE:8
+DTSTAMP:20261212T134547Z
+SEQUENCE:9
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:⚽ Doğan Türk Birliği İkinci Yarı 2–1 Çetinkaya TSK
+SUMMARY:⚽ Doğan Türk Birliği İkinci Yarı 2–2 Çetinkaya TSK
 DESCRIPTION:🏆 AKSA Süper Lig · 14. Hafta\n🔢 Maç No: 25424\n📍 Gi
  rne 20 Temmuz Mete Adanır Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 h
  ttps://ktff.org/maclar/25424
@@ -334,13 +334,13 @@ LOCATION:Girne 20 Temmuz Mete Adanır Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Doğan Türk Birliği İkinci Yar
- ı 2–1 Çetinkaya TSK
+ ı 2–2 Çetinkaya TSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Doğan Türk Birliği 
- İkinci Yarı 2–1 Çetinkaya TSK
+ İkinci Yarı 2–2 Çetinkaya TSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

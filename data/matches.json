@@ -1695,17 +1695,17 @@
   "match_no": 25421,
   "league": "super-lig",
   "week": 14,
-  "home": "Aslanköy GSD İkinci Yarı",
+  "home": "Aslanköy GSD",
   "away": "Mesarya SK",
   "date": "2026-12-12",
-  "time": null,
-  "home_score": 5,
+  "time": "14:00",
+  "home_score": 7,
   "away_score": 0,
   "status": null,
   "venue": "Gaziköy Şenol Stadı",
-  "rev": 7,
+  "rev": 8,
   "extra": {
-   "stamp": "20261212T133102Z",
+   "stamp": "20261212T134547Z",
    "venue_tries": 1
   }
  },
@@ -1717,13 +1717,13 @@
   "away": "Esentepe KSKK",
   "date": "2026-12-12",
   "time": null,
-  "home_score": 0,
-  "away_score": 4,
+  "home_score": 1,
+  "away_score": 5,
   "status": null,
   "venue": "Alsancak Mustafa Hidayet Çağlar Stadı",
-  "rev": 8,
+  "rev": 9,
   "extra": {
-   "stamp": "20261212T133102Z",
+   "stamp": "20261212T134547Z",
    "venue_tries": 1
   }
  },
@@ -1754,12 +1754,12 @@
   "date": "2026-12-12",
   "time": null,
   "home_score": 2,
-  "away_score": 1,
+  "away_score": 2,
   "status": null,
   "venue": "Girne 20 Temmuz Mete Adanır Stadı",
-  "rev": 8,
+  "rev": 9,
   "extra": {
-   "stamp": "20261212T131542Z",
+   "stamp": "20261212T134547Z",
    "venue_tries": 1
   }
  },
@@ -3571,13 +3571,13 @@
   "away": "Geçitkale GSK",
   "date": "2026-12-12",
   "time": null,
-  "home_score": 9,
-  "away_score": 1,
+  "home_score": 11,
+  "away_score": 2,
   "status": null,
   "venue": "Mormenekşe Cemal Balses Stadı",
-  "rev": 9,
+  "rev": 10,
   "extra": {
-   "stamp": "20261212T133105Z",
+   "stamp": "20261212T134550Z",
    "venue_tries": 1
   }
  },
