@@ -2385,11 +2385,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25421@ktff-takvim
-DTSTAMP:20261212T121543Z
-SEQUENCE:3
+DTSTAMP:20261212T123056Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:⚽ Aslanköy GSD İlk Yarı 1–0 Mesarya SK
+SUMMARY:⚽ Aslanköy GSD İlk Yarı 2–0 Mesarya SK
 DESCRIPTION:🏆 AKSA Süper Lig · 14. Hafta\n🔢 Maç No: 25421\n📍 Ga
  ziköy Şenol Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://ktff.o
  rg/maclar/25421
@@ -2399,14 +2399,14 @@ STATUS:CONFIRMED
 LOCATION:Gaziköy Şenol Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Aslanköy GSD İlk Yarı 1–0 Mes
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Aslanköy GSD İlk Yarı 2–0 Mes
  arya SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Aslanköy GSD İlk Yar
- ı 1–0 Mesarya SK
+ ı 2–0 Mesarya SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
@@ -2466,11 +2466,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25424@ktff-takvim
-DTSTAMP:20261212T121543Z
-SEQUENCE:5
+DTSTAMP:20261212T123056Z
+SEQUENCE:6
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:⚽ Doğan Türk Birliği İlk Yarı 0–1 Çetinkaya TSK
+SUMMARY:⚽ Doğan Türk Birliği İlk Yarı 1–1 Çetinkaya TSK
 DESCRIPTION:🏆 AKSA Süper Lig · 14. Hafta\n🔢 Maç No: 25424\n📍 Gi
  rne 20 Temmuz Mete Adanır Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 h
  ttps://ktff.org/maclar/25424
@@ -2480,14 +2480,14 @@ STATUS:CONFIRMED
 LOCATION:Girne 20 Temmuz Mete Adanır Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Doğan Türk Birliği İlk Yarı 0
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Doğan Türk Birliği İlk Yarı 1
  –1 Çetinkaya TSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Doğan Türk Birliği 
- İlk Yarı 0–1 Çetinkaya TSK
+ İlk Yarı 1–1 Çetinkaya TSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

@@ -1699,13 +1699,13 @@
   "away": "Mesarya SK",
   "date": "2026-12-12",
   "time": null,
-  "home_score": 1,
+  "home_score": 2,
   "away_score": 0,
   "status": null,
   "venue": "Gaziköy Şenol Stadı",
-  "rev": 3,
+  "rev": 4,
   "extra": {
-   "stamp": "20261212T121543Z",
+   "stamp": "20261212T123056Z",
    "venue_tries": 1
   }
  },
@@ -1753,13 +1753,13 @@
   "away": "Çetinkaya TSK",
   "date": "2026-12-12",
   "time": null,
-  "home_score": 0,
+  "home_score": 1,
   "away_score": 1,
   "status": null,
   "venue": "Girne 20 Temmuz Mete Adanır Stadı",
-  "rev": 5,
+  "rev": 6,
   "extra": {
-   "stamp": "20261212T121543Z",
+   "stamp": "20261212T123056Z",
    "venue_tries": 1
   }
  },
@@ -3571,13 +3571,13 @@
   "away": "Geçitkale GSK",
   "date": "2026-12-12",
   "time": null,
-  "home_score": 2,
-  "away_score": 0,
+  "home_score": 4,
+  "away_score": 1,
   "status": null,
   "venue": "Mormenekşe Cemal Balses Stadı",
-  "rev": 4,
+  "rev": 5,
   "extra": {
-   "stamp": "20261212T121546Z",
+   "stamp": "20261212T123059Z",
    "venue_tries": 1
   }
  },
@@ -3589,13 +3589,13 @@
   "away": "Düzkaya KOSK",
   "date": "2026-12-12",
   "time": null,
-  "home_score": 0,
+  "home_score": 1,
   "away_score": 0,
   "status": null,
   "venue": "Gönyeli Stadı",
-  "rev": 3,
+  "rev": 4,
   "extra": {
-   "stamp": "20261212T121546Z",
+   "stamp": "20261212T123059Z",
    "venue_tries": 1
   }
  },
