@@ -2383,11 +2383,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25538@ktff-takvim
-DTSTAMP:20261212T124544Z
-SEQUENCE:6
+DTSTAMP:20261212T130105Z
+SEQUENCE:7
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:⚽ Mormenekşe GBSK Devre Arası 5–1 Geçitkale GSK
+SUMMARY:⚽ Mormenekşe GBSK İkinci Yarı 5–1 Geçitkale GSK
 DESCRIPTION:🏆 AKSA 1. Lig · 14. Hafta\n🔢 Maç No: 25538\n📍 Mormen
  ekşe Cemal Balses Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://k
  tff.org/maclar/25538
@@ -2397,24 +2397,24 @@ STATUS:CONFIRMED
 LOCATION:Mormenekşe Cemal Balses Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mormenekşe GBSK Devre Arası 5–
- 1 Geçitkale GSK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mormenekşe GBSK İkinci Yarı 5
+ –1 Geçitkale GSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mormenekşe GBSK Devre 
- Arası 5–1 Geçitkale GSK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mormenekşe GBSK İkinc
+ i Yarı 5–1 Geçitkale GSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25540@ktff-takvim
-DTSTAMP:20261212T123059Z
-SEQUENCE:4
+DTSTAMP:20261212T130105Z
+SEQUENCE:5
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:⚽ Gönyeli SK İlk Yarı 1–0 Düzkaya KOSK
+SUMMARY:⚽ Gönyeli SK Devre Arası 1–0 Düzkaya KOSK
 DESCRIPTION:🏆 AKSA 1. Lig · 14. Hafta\n🔢 Maç No: 25540\n📍 Gönye
  li Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://ktff.org/maclar/2
  5540
@@ -2424,25 +2424,25 @@ STATUS:CONFIRMED
 LOCATION:Gönyeli Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Gönyeli SK İlk Yarı 1–0 Düzk
- aya KOSK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Gönyeli SK Devre Arası 1–0 Dü
+ zkaya KOSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Gönyeli SK İlk Yarı 
- 1–0 Düzkaya KOSK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Gönyeli SK Devre Aras
+ ı 1–0 Düzkaya KOSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25541@ktff-takvim
-DTSTAMP:20261212T121546Z
-SEQUENCE:3
+DTSTAMP:20261212T130105Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:⚽ Çello Dikmen Gücü SK İlk Yarı 0–1 M. Hacıali Yılmazkö
- y SK
+SUMMARY:⚽ Çello Dikmen Gücü SK Devre Arası 0–1 M. Hacıali Yılmazk
+ öy SK
 DESCRIPTION:🏆 AKSA 1. Lig · 14. Hafta\n🔢 Maç No: 25541\n📍 Dikmen
   Dr. Fazıl Küçük Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https:/
  /ktff.org/maclar/25541
@@ -2452,14 +2452,14 @@ STATUS:CONFIRMED
 LOCATION:Dikmen Dr. Fazıl Küçük Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Çello Dikmen Gücü SK İlk Yarı
-  0–1 M. Hacıali Yılmazköy SK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Çello Dikmen Gücü SK Devre Aras
+ ı 0–1 M. Hacıali Yılmazköy SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Çello Dikmen Gücü SK
-  İlk Yarı 0–1 M. Hacıali Yılmazköy SK
+  Devre Arası 0–1 M. Hacıali Yılmazköy SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

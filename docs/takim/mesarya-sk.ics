@@ -314,11 +314,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25421@ktff-takvim
-DTSTAMP:20261212T123056Z
-SEQUENCE:4
+DTSTAMP:20261212T130102Z
+SEQUENCE:5
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:⚽ Aslanköy GSD İlk Yarı 2–0 Mesarya SK
+SUMMARY:⚽ Aslanköy GSD İkinci Yarı 2–0 Mesarya SK
 DESCRIPTION:🏆 AKSA Süper Lig · 14. Hafta\n🔢 Maç No: 25421\n📍 Ga
  ziköy Şenol Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://ktff.o
  rg/maclar/25421
@@ -328,14 +328,14 @@ STATUS:CONFIRMED
 LOCATION:Gaziköy Şenol Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Aslanköy GSD İlk Yarı 2–0 Mes
- arya SK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Aslanköy GSD İkinci Yarı 2–0 
+ Mesarya SK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Aslanköy GSD İlk Yar
- ı 2–0 Mesarya SK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Aslanköy GSD İkinci Y
+ arı 2–0 Mesarya SK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
