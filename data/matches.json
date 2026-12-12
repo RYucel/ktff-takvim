@@ -1718,12 +1718,12 @@
   "date": "2026-12-12",
   "time": null,
   "home_score": 0,
-  "away_score": 1,
+  "away_score": 2,
   "status": null,
   "venue": "Alsancak Mustafa Hidayet Çağlar Stadı",
-  "rev": 4,
+  "rev": 5,
   "extra": {
-   "stamp": "20261212T121543Z",
+   "stamp": "20261212T124541Z",
    "venue_tries": 1
   }
  },
@@ -3567,17 +3567,17 @@
   "match_no": 25538,
   "league": "1-lig",
   "week": 14,
-  "home": "Mormenekşe GBSK İlk Yarı",
+  "home": "Mormenekşe GBSK Devre Arası",
   "away": "Geçitkale GSK",
   "date": "2026-12-12",
   "time": null,
-  "home_score": 4,
+  "home_score": 5,
   "away_score": 1,
   "status": null,
   "venue": "Mormenekşe Cemal Balses Stadı",
-  "rev": 5,
+  "rev": 6,
   "extra": {
-   "stamp": "20261212T123059Z",
+   "stamp": "20261212T124544Z",
    "venue_tries": 1
   }
  },

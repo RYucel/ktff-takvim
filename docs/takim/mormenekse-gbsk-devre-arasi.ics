@@ -3,18 +3,18 @@ VERSION:2.0
 PRODID:-//ktff-takvim//TR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Mormenekşe GBSK İlk Yarı Fikstürü
-X-WR-CALDESC:Mormenekşe GBSK İlk Yarı maçları. Kaynak: ktff.org
+X-WR-CALNAME:Mormenekşe GBSK Devre Arası Fikstürü
+X-WR-CALDESC:Mormenekşe GBSK Devre Arası maçları. Kaynak: ktff.org
 X-WR-TIMEZONE:Europe/Nicosia
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:ktff-25538@ktff-takvim
-DTSTAMP:20261212T123059Z
-SEQUENCE:5
+DTSTAMP:20261212T124544Z
+SEQUENCE:6
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:⚽ Mormenekşe GBSK İlk Yarı 4–1 Geçitkale GSK
+SUMMARY:⚽ Mormenekşe GBSK Devre Arası 5–1 Geçitkale GSK
 DESCRIPTION:🏆 AKSA 1. Lig · 14. Hafta\n🔢 Maç No: 25538\n📍 Mormen
  ekşe Cemal Balses Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://k
  tff.org/maclar/25538
@@ -24,14 +24,14 @@ STATUS:CONFIRMED
 LOCATION:Mormenekşe Cemal Balses Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mormenekşe GBSK İlk Yarı 4–1 
- Geçitkale GSK
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mormenekşe GBSK Devre Arası 5–
+ 1 Geçitkale GSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mormenekşe GBSK İlk Y
- arı 4–1 Geçitkale GSK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mormenekşe GBSK Devre 
+ Arası 5–1 Geçitkale GSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
