@@ -2383,27 +2383,28 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ktff-25538@ktff-takvim
-DTSTAMP:20261121T095447Z
-SEQUENCE:2
-DTSTART:20261212T120000Z
-DTEND:20261212T135000Z
-SUMMARY:⚽ Mormenekşe GBSK – Geçitkale GSK
+DTSTAMP:20261212T120108Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:⚽ Mormenekşe GBSK İlk Yarı 0–0 Geçitkale GSK
 DESCRIPTION:🏆 AKSA 1. Lig · 14. Hafta\n🔢 Maç No: 25538\n📍 Mormen
- ekşe Cemal Balses Stadı\n🔗 https://ktff.org/maclar/25538
+ ekşe Cemal Balses Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 https://k
+ tff.org/maclar/25538
 URL:https://ktff.org/maclar/25538
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Mormenekşe Cemal Balses Stadı
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mormenekşe GBSK – Geçitkale GS
- K
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Mormenekşe GBSK İlk Yarı 0–0 
+ Geçitkale GSK
 TRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mormenekşe GBSK – Ge
- çitkale GSK
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mormenekşe GBSK İlk Y
+ arı 0–0 Geçitkale GSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

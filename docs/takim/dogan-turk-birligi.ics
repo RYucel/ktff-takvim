@@ -346,30 +346,4 @@ DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Mağusa Türk Gücü 2
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
-BEGIN:VEVENT
-UID:ktff-25424@ktff-takvim
-DTSTAMP:20261203T093106Z
-SEQUENCE:3
-DTSTART:20261212T120000Z
-DTEND:20261212T135000Z
-SUMMARY:⚽ Doğan Türk Birliği – Çetinkaya TSK
-DESCRIPTION:🏆 AKSA Süper Lig · 14. Hafta\n🔢 Maç No: 25424\n📍 Gi
- rne 20 Temmuz Mete Adanır Stadı\n🔗 https://ktff.org/maclar/25424
-URL:https://ktff.org/maclar/25424
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Girne 20 Temmuz Mete Adanır Stadı
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Doğan Türk Birliği – Çetinka
- ya TSK
-TRIGGER:-PT2H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Doğan Türk Birliği 
- – Çetinkaya TSK
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

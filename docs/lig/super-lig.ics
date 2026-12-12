@@ -2384,6 +2384,60 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ktff-25422@ktff-takvim
+DTSTAMP:20261212T120105Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:⚽ Alsancak Yeşilova SK İlk Yarı 0–0 Esentepe KSKK
+DESCRIPTION:🏆 AKSA Süper Lig · 14. Hafta\n🔢 Maç No: 25422\n📍 Al
+ sancak Mustafa Hidayet Çağlar Stadı\n⏰ Saat henüz açıklanmadı.\n
+ 🔗 https://ktff.org/maclar/25422
+URL:https://ktff.org/maclar/25422
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Alsancak Mustafa Hidayet Çağlar Stadı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Alsancak Yeşilova SK İlk Yarı 0
+ –0 Esentepe KSKK
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Alsancak Yeşilova SK 
+ İlk Yarı 0–0 Esentepe KSKK
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ktff-25424@ktff-takvim
+DTSTAMP:20261212T120105Z
+SEQUENCE:4
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:⚽ Doğan Türk Birliği İlk Yarı 0–0 Çetinkaya TSK
+DESCRIPTION:🏆 AKSA Süper Lig · 14. Hafta\n🔢 Maç No: 25424\n📍 Gi
+ rne 20 Temmuz Mete Adanır Stadı\n⏰ Saat henüz açıklanmadı.\n🔗 h
+ ttps://ktff.org/maclar/25424
+URL:https://ktff.org/maclar/25424
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Girne 20 Temmuz Mete Adanır Stadı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Doğan Türk Birliği İlk Yarı 0
+ –0 Çetinkaya TSK
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Doğan Türk Birliği 
+ İlk Yarı 0–0 Çetinkaya TSK
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ktff-25421@ktff-takvim
 DTSTAMP:20261121T095437Z
 SEQUENCE:2
@@ -2405,32 +2459,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Aslanköy GSD – Mesar
  ya SK
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ktff-25422@ktff-takvim
-DTSTAMP:20261121T095437Z
-SEQUENCE:2
-DTSTART:20261212T120000Z
-DTEND:20261212T135000Z
-SUMMARY:⚽ Alsancak Yeşilova SK – Esentepe KSKK
-DESCRIPTION:🏆 AKSA Süper Lig · 14. Hafta\n🔢 Maç No: 25422\n📍 Al
- sancak Mustafa Hidayet Çağlar Stadı\n🔗 https://ktff.org/maclar/25422
-URL:https://ktff.org/maclar/25422
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Alsancak Mustafa Hidayet Çağlar Stadı
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Alsancak Yeşilova SK – Esentepe
-  KSKK
-TRIGGER:-PT2H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Alsancak Yeşilova SK 
- – Esentepe KSKK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
@@ -2457,32 +2485,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Cihangir GSK – Mağus
  a Türk Gücü
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ktff-25424@ktff-takvim
-DTSTAMP:20261203T093106Z
-SEQUENCE:3
-DTSTART:20261212T120000Z
-DTEND:20261212T135000Z
-SUMMARY:⚽ Doğan Türk Birliği – Çetinkaya TSK
-DESCRIPTION:🏆 AKSA Süper Lig · 14. Hafta\n🔢 Maç No: 25424\n📍 Gi
- rne 20 Temmuz Mete Adanır Stadı\n🔗 https://ktff.org/maclar/25424
-URL:https://ktff.org/maclar/25424
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Girne 20 Temmuz Mete Adanır Stadı
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⚽ Maç Hatırlatması: ⚽ Doğan Türk Birliği – Çetinka
- ya TSK
-TRIGGER:-PT2H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏱️ Maç 15 dk sonra başlıyor! ⚽ Doğan Türk Birliği 
- – Çetinkaya TSK
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
